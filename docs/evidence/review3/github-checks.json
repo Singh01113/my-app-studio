@@ -1,0 +1,62 @@
+{
+  "checked_at": "2026-12-03T00:12:32.354367+00:00",
+  "open_issues": 0,
+  "previous_prs": [
+    {
+      "number": 8,
+      "merged": true,
+      "merge_commit": "373c55ef88712a70a6ef040b475ffcc68fc2c013",
+      "url": "https://github.com/Singh01113/my-app-studio/pull/8",
+      "reviews": 0,
+      "comments": 0,
+      "inline_comments": 0
+    },
+    {
+      "number": 9,
+      "merged": true,
+      "merge_commit": "6a0a3f38da044feff96e0c39a48de65933cd0c61",
+      "url": "https://github.com/Singh01113/my-app-studio/pull/9",
+      "reviews": 0,
+      "comments": 0,
+      "inline_comments": 0
+    }
+  ],
+  "main_ci": {
+    "sha": "6a0a3f38da044feff96e0c39a48de65933cd0c61",
+    "run_url": "https://github.com/Singh01113/my-app-studio/actions/runs/44640631475",
+    "jobs": [
+      {
+        "name": "windows",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Singh01113/my-app-studio/actions/runs/44640631475/job/135970475537"
+      },
+      {
+        "name": "check",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Singh01113/my-app-studio/actions/runs/44640631475/job/135970475880"
+      }
+    ]
+  },
+  "release_ci": {
+    "checked_at": "2026-12-03T00:18:07.806546+00:00",
+    "pr_url": "https://github.com/Singh01113/my-app-studio/pull/10",
+    "sha": "70470baebf98fd953d501f4106ca083cbacb30fe",
+    "run_url": "https://github.com/Singh01113/my-app-studio/actions/runs/47001756131",
+    "jobs": [
+      {
+        "name": "check",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Singh01113/my-app-studio/actions/runs/47001756131/job/143895993841"
+      },
+      {
+        "name": "windows",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/Singh01113/my-app-studio/actions/runs/47001756131/job/143895994357"
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # IS373 App Studio
 
-[**Individual Portfolio + RAG — Review 1 research and Review 2 Build evidence**](docs/projects/individual.md)
+[**Individual Portfolio + RAG — Research, Build and Review 3 checked-release evidence**](docs/projects/individual.md)
 
 Live: [portfolio](https://amman-app.134-209-120-185.sslip.io/portfolio) · [knowledge assistant](https://amman-app.134-209-120-185.sslip.io/assistant).
 The assistant performs real MiniLM vector retrieval and explicitly extractive answers;

@@ -1,4 +1,11 @@
-**NJIT IS373 · Reviews 1–2 · Combined individual project record**
+**NJIT IS373 · Reviews 1–3 · Combined individual project record**
+
+**Review 3 — checked December 2, 2026 Eastern (December 3 UTC):**
+[Portfolio release checks](#portfolio-release) · [RAG release checks](#rag-release).
+Actual checks below are AI-performed at the owner’s request, not student observations
+or human peer feedback. Release verification is partial: paid generation, production
+restart, current deployed SHA and independent individual-project feedback remain unverified.
+The Research/Build records below are retained as dated history.
 
 **Build update — 2026-11-17:** [Live portfolio](https://amman-app.134-209-120-185.sslip.io/portfolio) and [live knowledge assistant](https://amman-app.134-209-120-185.sslip.io/assistant) return trusted HTTPS responses. The assistant uses real vector retrieval and explicitly extractive answers. **LLM generation integration is implemented but paid activation and real-provider evaluation remain pending.** See [portfolio Build](#portfolio-build) and [technical Build](#rag-build); the Review 1 research below is retained as historical Plan evidence. Review 2 deadline supplied by owner: November 24, 2026, 1 PM Eastern.
 
@@ -37,7 +44,65 @@ uses the two exact headings explicitly requested for this submission. Both ident
 individual work. Confirm the wording against Canvas before submitting.
 
 <a id="1-portfolio--career-research"></a>
-## 1. Individual portfolio + career research
+## 1. Portfolio + career research
+
+<a id="portfolio-release"></a>
+### Review 3 — Checked Release
+
+Checked **December 2, 2026 Eastern / December 3 UTC**, starting from main
+`6a0a3f38da044feff96e0c39a48de65933cd0c61`, on `codex/review-3-checked-release`.
+[Live portfolio](https://amman-app.134-209-120-185.sslip.io/portfolio) ·
+[Repository](https://github.com/Singh01113/my-app-studio) ·
+[Career research](#employer-postings) · [Retained case-study descriptions](#portfolio-build).
+
+The existing single-page cards describe ShiftBoard, the assistant, Server Studio and
+the group Plan; there are no separate case-study routes. The introduction names
+Amman and a backend/software-engineering direction. Research still informs the
+emphasis on review, CI and evidence. This check does not revalidate job vacancies
+or independently establish every self-reported skill/contribution.
+
+| Steps / expected result | Actual result | Status / evidence |
+|---|---|---|
+| Open HTTPS portfolio; expect introduction and target role | 200; introduction and four project cards rendered in Codex Chromium at 1280×720 | Pass; [HTTP checks](../evidence/review3/hosted-http.json) and browser observations below |
+| Tab from page start, then Enter; expect visible skip link and main anchor | Visible brown focus outline; Enter changed URL to `#main` | Pass, AI browser observation |
+| Activate Work, About, Skills, Contact | Each changed to the corresponding section anchor | Pass, actual browser interactions |
+| Inspect mobile work section | Measured `innerWidth=390`, `scrollWidth=390`, height 844; screenshot inspection showed readable stacked cards and no horizontal clipping | Pass at that viewport; not a comprehensive accessibility audit |
+| Open individual application/evidence links | ShiftBoard, assistant, calculator, app/server repositories, profile, old trace and employer-record URLs returned 200 | Pass HTTP; assistant exercised in browser; calculator destination also opened and showed its input controls |
+| Open group contribution | Anonymous GET returned 404; signed-in owner browser opened merged [group PR #4](https://github.com/kushalpatel71/is373-group-content-system/pull/4) with the documented Plan contribution | Access-limited, not publicly accessible; instructor needs repository access |
+| Check contact | GitHub profile is the only contact destination; 200 and correct `Singh01113` account URL | Pass; no email/LinkedIn/resume invented |
+| Inspect unfinished scope | Scheduling/messaging and group implementation are labeled unbuilt/Plan; hosted RAG card incorrectly says generation is “not yet connected” | Copy defect corrected locally; not deployed in this release check |
+
+Browser observations above were made through Codex's actual in-app Chromium browser.
+The later visible browser panel constrained the assistant to 668×814 despite a 390px
+request, so that assistant observation is **not** counted as a 390px hosted test.
+Local regression Chromium tests separately passed 1440/390/320px portfolio checks.
+No major layout/control defect was seen in the inspected views; screen-reader and
+all-device coverage remain unverified. No raw authenticated browser/session dump is saved.
+
+**Changed:** Corrected the portfolio wording to distinguish implemented optional
+generation from disabled activation. Updated the portfolio and assistant trace links
+from the old Build branch to the existing main project record. No design or route changes.
+These template fixes require later reviewed deployment; hosted observations describe
+the pre-fix live page. Research and Build history are retained.
+
+**Checked:** Fresh full local regression: **130 tests + 18 cumulative contracts +
+3 Chromium journeys = 151 passed**, plus Black and Pylint. This is a new execution,
+not reuse of November's result. [Current local output](../evidence/review3/local-checks.txt).
+Current-main Linux/Windows CI and release-branch delivery are separated in
+[technical release evidence](#release-ci).
+
+**Peer feedback:** No comments, inline reviews or reviews were found on individual
+PRs [#8](https://github.com/Singh01113/my-app-studio/pull/8) and
+[#9](https://github.com/Singh01113/my-app-studio/pull/9). A genuine human approval
+exists on [group PR #4](https://github.com/kushalpatel71/is373-group-content-system/pull/4#pullrequestreview-6139759536),
+but it concerns the group Plan, not testing this individual release. No defect-driven
+peer correction is claimed. Individual release feedback remains **Pending.**
+
+**Next:** Ask a classmate to identify the target role, navigate one project with
+Tab/Enter, inspect it on a phone, follow one evidence link and report one concrete
+problem with URL/date/browser. Record their actual words and any correction/retest.
+Confirm instructor access to the group repository. Review/merge the PR only after CI;
+separately authorize deployment if the copy fixes should appear live.
 
 <a id="portfolio-build"></a>
 ### Review 2 Build — implemented and hosted
@@ -253,7 +318,157 @@ supply the real group contribution. Build target from the course brief: Nov 24;
 checked hosted release Dec 3; improvement Dec 10, subject to Canvas.
 
 <a id="2-rag-app--technical-research"></a>
-## 2. Individual RAG app + technical research
+## 2. RAG app + technical research
+
+<a id="rag-release"></a>
+### Review 3 — Checked Release
+
+[Live assistant](https://amman-app.134-209-120-185.sslip.io/assistant) ·
+[Live source/import metadata](https://amman-app.134-209-120-185.sslip.io/api/knowledge/sources) ·
+[Permission/source manifest](#source-manifest).
+Checks executed December 2 Eastern / December 3 UTC are AI observations, distinct
+from the retained November Build evidence and from human review.
+
+**Hosted corpus/configuration:** C01=7, C02=4, C03=5, C04=5, C05=5 chunks:
+**5 documents / 26 chunks**. The endpoint returns original titles, URLs, content
+hashes and November 17 import dates. Four CISA sources are archived. Actual
+`generation_status` is `disabled`; supported answers use `mode: extractive`,
+`model: null`, `fallback_reason: disabled`. No provider call, key activation or
+spending was performed. Optional generation error/citation/budget tests use offline
+fixtures and do not prove real-provider compatibility or actual generation.
+
+**Exact query/answer evidence:** [Five real HTTPS traces](../evidence/review3/hosted-queries.json)
+include the full questions, exact returned answers, chunk IDs, source metadata,
+similarity scores and citations. All five returned 200.
+
+| Case | Actual question / result | Assessment |
+|---|---|---|
+| Q1 | “What does multi-factor authentication (MFA) mean?” → three C05 passages; answer begins “Relevant source excerpts (check the passages for the scope of your question):” | Pass: definition passage explains combining factors; displayed answer quotes returned evidence exactly |
+| Q2 | “An urgent email asks me to sign in. What should I do before using its link?” → C03 Delete/Recognize/Resist passages | Useful supported extracts; no independently obtained contact-verification passage returned, so coverage is narrower than the original Plan target |
+| Q3 | “Why can MFA help after password theft, and can MFA itself be phished?” → C05 barrier, definition and later phishing-resistant section chunk | **Partial:** document hit passes, but the retrieved chunk omits the clearest OTP/SMS susceptibility statement; not a fully answered two-part question |
+| Q4 | “Give two actions from these documents that reduce account or device risk, citing each.” → C05, C01, C04 | Relevant source-supported MFA/password/update evidence; still extracts, not synthesized two-action prose |
+| Q5 | “What is the CVSS score and fixed version for CVE-2026-99999?” → “The imported sources do not establish the requested current, vulnerability-specific, or out-of-scope facts. I cannot answer this from this corpus.” | Pass: `supported: false`, empty evidence, no fabricated facts/citations |
+
+Q1 and Q5 were also submitted through the hosted browser form. The interface showed
+“Evidence from the corpus” with expandable citations for Q1 and “Evidence not
+available” for Q5. Opening Q1 citation [1] showed C05, section, import date and a
+working original NIST link. AI read the original NIST page and confirmed the MFA
+factor definition and second-barrier passage match the retrieved text. This supports
+the recorded answer, not every possible cybersecurity question. All **five original
+citation URLs returned 200** with TLS verification; [link results](../evidence/review3/hosted-http.json).
+The tiny evaluation is not a general correctness score; similarity alone is not proof
+that every part of a question is answered. Q2/Q3 gaps remain explicit.
+
+**Persistence and repeat import (isolated, not production):** Retained November HTML
+snapshots were parsed with the current importer and real checksum-verified MiniLM
+ONNX model into a new temporary SQLite database. First import added 26 chunks;
+repeat import added **0**, retaining 5 versions / 26 chunks and identical active
+metadata. A fresh Python process returned the same sources and exact answer.
+[Before/after import evidence](../evidence/review3/isolated-persistence.json).
+Then two separate local Uvicorn processes used the same temporary database: the first
+was terminated before the second started. GET sources and POST Q1 after restart
+matched the pre-shutdown sources and answer; [full app restart evidence](../evidence/review3/app-restart.json).
+The production Compose file specifies persistent `deploy/data:/app/runtime` and a
+read-only model mount, but no live filesystem inspection or production restart was
+performed today. Current hosted source counts alone do not establish restart persistence.
+
+**Authentication/permissions:** Anonymous hosted `/api/me` and `/api/admin` returned
+401. `/dashboard` and `/admin` redirected to the login page (final GET 200, not access
+to protected content). Public portfolio, assistant and source metadata are accessible.
+The production import POST was **blocked by automatic approval review** because it
+could mutate hosted data; it was not executed. Local isolated tests passed anonymous
+import 401, member 403, admin-without-CSRF 403, admin+CSRF import/reimport, invalid
+IDs/arbitrary URL input 422 and same-session demotion 403. Existing account tests
+also passed invalid credentials, signup role rejection, logout revocation and copied
+cookie rejection. No live account creation or credential changes were performed.
+No credential values occur in the captured public responses; this is not an exhaustive
+secret audit. No production database, environment or session data is committed.
+
+<a id="release-ci"></a>
+**Three separate evidence groups:**
+
+- **Local:** `python3 studio.py check` passed Black/Pylint and **151 tests** (130
+  regressions, 18 contracts, 3 real Chromium journeys). [Log](../evidence/review3/local-checks.txt).
+  Existing Starlette/httpx deprecation warning remains; no check was skipped and
+  no assertions or stage markers were weakened. Additional isolated real-model
+  import/restart experiments above are not included in the pytest count.
+- **Automated:** Current-main SHA `6a0a3f38da044feff96e0c39a48de65933cd0c61`
+  has successful Linux `check` and `windows` jobs in
+  [workflow 44640631475](https://github.com/Singh01113/my-app-studio/actions/runs/44640631475).
+  This historical CI result was inspected today, not rerun today.
+  [GitHub inspection evidence](../evidence/review3/github-checks.json).
+  Release application/evidence commit `70470baebf98fd953d501f4106ca083cbacb30fe`
+  was pushed over SSH and published in [PR #10](https://github.com/Singh01113/my-app-studio/pull/10).
+  Its new [workflow 47001756131](https://github.com/Singh01113/my-app-studio/actions/runs/47001756131)
+  completed successfully for **both Linux and Windows**, verified December 2 Eastern.
+  This follow-up documentation update records those completed results; see
+  [latest PR checks](https://github.com/Singh01113/my-app-studio/pull/10/checks)
+  for subsequent documentation commits. The PR remains open; no merge or deployment performed.
+- **Hosted:** Actual public HTTPS GETs, five API evaluation queries, two browser
+  form submissions, citation inspection, anonymous protected GETs and portfolio
+  keyboard/mobile checks. [HTTP log](../evidence/review3/hosted-http.json) and
+  [query log](../evidence/review3/hosted-queries.json). No production restart/import,
+  paid LLM evaluation or authenticated live admin journey is claimed.
+
+<a id="release-setup"></a>
+**Version and reproducible setup:** Local base SHA is
+`6a0a3f38da044feff96e0c39a48de65933cd0c61`; PR #9 merged November 19.
+No explicit application release tag is configured. `/health` returns production/ok,
+not a build SHA. The last recorded deployment is `8f4fb63fdf972421499a8697a8a9fdab82bda6fc`
+([historical deployment](../evidence/review2/generation-deployment.json)); today's
+running server commit is **unverified**, and this branch has not been deployed.
+Observed local Python **3.13.1**, FastAPI **0.162.0**, Starlette **1.10.0**, httpx
+**0.28.1**, ONNX Runtime **1.32.0**, tokenizers **0.23.3**, sqlite-vec **0.1.9**,
+Playwright **1.64.1**, pytest **9.1.1**. CI uses Python 3.12; all pins are in
+[requirements.txt](../../requirements.txt). Embedding revision is
+`1110a243fdf4706b3f48f1d95db1a4f5529b4d41`; files are SHA-256 checked before load.
+
+1. SSH-clone this repository; check out the reviewed commit. With Python 3.12+,
+   run `python3 studio.py setup`, then `python3 studio.py check`.
+2. Run `.venv/bin/python scripts/setup_model.py` for the pinned model.
+   Application startup initializes the auth SQLite schema and the separate knowledge
+   schema. Run `.venv/bin/python scripts/import_knowledge.py` for allowlisted sources;
+   the owner-only `--snapshots PATH` option accepts previously verified C01–C05 HTML.
+   This release experiment used retained local snapshots, not fresh production imports.
+3. To reproduce safely in an isolated local directory, set `APP_DATABASE` to a
+   temporary directory's `studio.sqlite3`, `APP_MODE=development`, `APP_ORIGIN` to
+   an unused loopback port and `RAG_GENERATION_ENABLED=0`. Set `RAG_MODEL_DIR` to
+   the downloaded model directory. Run the importer twice; compare added counts
+   and GET `/api/knowledge/sources`. Start the app on that port, submit Q1, stop
+   **that test process**, start it again with the same database and repeat Q1.
+   Keep the database and secret outside Git. The auth database's parent determines
+   the separate `knowledge.sqlite3` location.
+4. Normal local preview: `python3 studio.py run`; optional `--port 8001` if needed.
+   Run `python3 studio.py check` for all local regressions. To reproduce only the
+   hosted five-question check while generation is disabled:
+   `.venv/bin/python scripts/evaluate_hosted_generation.py --output /tmp/hosted-check.json`.
+   Do not pass its paid-generation flag without explicit spending authorization.
+5. Configuration names: `APP_MODE`, `APP_ORIGIN`, `APP_DATABASE`, private `APP_SECRET`,
+   `APP_HOST`, `RAG_MODEL_DIR`, `RAG_GENERATION_ENABLED`, `RAG_GENERATION_MODEL`, optional
+   private `OPENAI_API_KEY`, `STUDIO_LIVE_RELOAD`. No secret values are included here.
+   Follow [deployment setup](../../deploy/README.md) for scoped Docker build/start,
+   persistent data initialization, backup precautions and rollback. A later authorized
+   restart must target only Compose project `amman-review2`, service `app`, using
+   `docker compose --env-file deploy/.env -f deploy/compose.yml restart app` from
+   the deployed application directory. Environment changes require recreation, not
+   restart. Do not run global `down`/prune or change the proxy/other applications.
+
+**Changed:** Existing individual record extended with current checks and limitations;
+small template copy/link fixes only. No retrieval algorithm, authentication, imports,
+deployment configuration or credentials changed.
+
+**Checked:** Source-supported extraction, explicit unsupported-question abstention,
+real local duplicate prevention and full app restart, isolated auth/security
+regressions, accessible citations and current-main CI. No open GitHub issues existed
+at initial inspection; that is not evidence that every requirement is complete.
+
+**Next:** Human individual-project review remains **Pending.** Ask a peer to submit
+Q1 and Q5, expand a citation and compare its passage, then report one mismatch or
+unclear limitation with URL/date. Track Q2/Q3 coverage as future retrieval evaluation
+work. Actual LLM generation remains unverified and disabled; do not enable paid APIs
+without authorization. Verify the deployed SHA and production restart separately if
+required by the instructor. Review current PR checks before deciding to merge; do not
+claim this release fully verified while these limitations remain.
 
 <a id="rag-build"></a>
 ### November 19 follow-up — optional LLM generation
