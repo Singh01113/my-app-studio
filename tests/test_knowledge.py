@@ -169,3 +169,21 @@ def test_import_fetch_failure_is_helpful(client, settings, monkeypatch):
     )
     assert response.status_code == 502
     assert "previous active source" in response.json()["detail"]
+
+
+def test_answer_includes_fourth_relevant_passage(client, monkeypatch):
+    """Relevant fourth-ranked evidence survives selection without relaxing thresholds."""
+    service = client.app.state.knowledge
+    monkeypatch.setattr(service, "_embedder", FixtureEmbedder())
+    sample = document()
+    sample["sections"] = [
+        {"heading": "Fixture", "text": f"Unique password advice number {i}."}
+        for i in range(5)
+    ]
+    service.store.import_document(sample, service.embedder)
+    monkeypatch.setenv("RAG_GENERATION_ENABLED", "0")
+    answer = service.answer("password advice")
+    assert len(answer["evidence"]) == 4
+    assert answer["evidence"][3]["text"] in answer["answer"]
+    assert "[4]" in answer["answer"] and "[5]" not in answer["answer"]
+    assert not service.answer("What is CVE-2026-99999?")["evidence"]

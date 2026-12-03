@@ -183,8 +183,23 @@ production import/restart, credentials or paid generation activation was perform
 Full local regression rerun: 151 tests passed; hosted extraction/abstention works,
 with documented Q2/Q3 coverage and peer/version/production-restart limitations.
 
-[Review 3 PR #10](https://github.com/Singh01113/my-app-studio/pull/10) is open.
+[Review 3 PR #10](https://github.com/Singh01113/my-app-studio/pull/10) was merged by the owner as `b5caab9` (status corrected December 3).
 Application/evidence commit `70470baebf98fd953d501f4106ca083cbacb30fe` passed
 both Linux and Windows in [workflow 47001756131](https://github.com/Singh01113/my-app-studio/actions/runs/47001756131).
 This documentation follow-up records those results; latest PR checks apply to
 subsequent evidence-only commits. No merge or deployment performed.
+
+
+## Review 3 targeted follow-up · December 3, 2026
+
+Owner authorized focused fixes, local/hosted checks and a new PR from latest main.
+Four-passage retrieval fixes the observed Q2/Q3 coverage gap without changing sources,
+embeddings, relevance thresholds or persistence. Generation supports citation four
+under unchanged byte/token/quota limits and remains disabled. Portfolio now reflects
+verified group MVP and accepted database contributions, with AI assistance disclosed.
+Local full check: 153 passing tests; isolated import/restart and local/hosted browser
+checks passed. Hosted still serves old code. No production restart/deploy/import,
+paid call, key creation or new learner excerpt. LEARNING is unchanged.
+[Detailed current results and limitations](docs/projects/individual.md#review-3-targeted-improvements).
+
+[Follow-up PR #11](https://github.com/Singh01113/my-app-studio/pull/11), implementation commit `10184cb`; remains unmerged pending release decisions.

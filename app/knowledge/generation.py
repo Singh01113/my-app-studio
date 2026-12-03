@@ -27,7 +27,7 @@ class Citation(BaseModel):
     """A passage ordinal and a quote that must exist in that exact passage."""
 
     model_config = ConfigDict(extra="forbid", strict=True)
-    passage: int = Field(ge=1, le=3)
+    passage: int = Field(ge=1, le=4)
     quote: str = Field(min_length=12, max_length=500)
 
 
@@ -64,7 +64,7 @@ def configuration():
 
 
 def request_body(question, evidence, model):
-    """Send only this question and at most three bounded public source passages."""
+    """Send only this question and at most four bounded public source passages."""
     passages = [
         {
             "passage": i,
@@ -76,7 +76,7 @@ def request_body(question, evidence, model):
     ]
     data = json.dumps({"question": question, "passages": passages}, ensure_ascii=False)
     if (
-        not 1 <= len(evidence) <= 3
+        not 1 <= len(evidence) <= 4
         or len(question) > 1000
         or len(data.encode()) > 12000
     ):

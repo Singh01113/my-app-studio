@@ -185,8 +185,19 @@ def test_portfolio_navigation_and_assistant_empty_state(page, server):
     page.goto(server.url + "/portfolio")
     page.keyboard.press("Tab")
     expect(page.get_by_role("link", name="Skip to content")).to_be_focused()
-    page.get_by_role("link", name="Work", exact=True).click()
-    expect(page.locator("#work")).to_be_in_viewport()
+    page.keyboard.press("Enter")
+    for label, anchor in (
+        ("Work", "work"),
+        ("About", "about"),
+        ("Skills", "skills"),
+        ("Contact", "contact"),
+    ):
+        page.get_by_role("link", name=label, exact=True).click()
+        expect(page.locator("#" + anchor)).to_be_in_viewport()
+    assert (
+        page.locator("#contact a").get_attribute("href")
+        == "https://github.com/Singh01113"
+    )
     for width in (1440, 390, 320):
         page.set_viewport_size({"width": width, "height": 900})
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")

@@ -1,5 +1,9 @@
 **NJIT IS373 · Reviews 1–3 · Combined individual project record**
 
+**December 3 follow-up:** [Targeted improvements and current limitations](#review-3-targeted-improvements).
+PR #10 is merged. New retrieval/portfolio fixes are tested locally and await release;
+production still serves the older three-passage, extractive version.
+
 **Review 3 — checked December 2, 2026 Eastern (December 3 UTC):**
 [Portfolio release checks](#portfolio-release) · [RAG release checks](#rag-release).
 Actual checks below are AI-performed at the owner’s request, not student observations
@@ -45,6 +49,111 @@ individual work. Confirm the wording against Canvas before submitting.
 
 <a id="1-portfolio--career-research"></a>
 ## 1. Portfolio + career research
+
+<a id="review-3-targeted-improvements"></a>
+### Review 3 follow-up — targeted improvements, December 3, 2026
+
+Owner requested safe fixes after submitting Canvas. Work starts from merged main
+`b5caab9e31ea9538e9463e7d21362121184b870e`, branch
+`codex/review-3-targeted-fixes`. [Follow-up PR #11](https://github.com/Singh01113/my-app-studio/pull/11), implementation/evidence commit `10184cbe3ca2d4525c6b7f8dd5792a75e7364c9d`. [Exact current PR checks](https://github.com/Singh01113/my-app-studio/pull/11/checks). All checks here are AI-executed, not peer feedback.
+The earlier Review 1/2/3 evidence files are preserved unchanged.
+
+| Area | Implemented / tested locally now | Verified hosted now / remaining |
+|---|---|---|
+| Retrieval | Four evidence passages instead of three; same real MiniLM model, scores, thresholds, source IDs and database schema | Hosted still returns three; deployment pending |
+| Generation | Four-passage citation/input contract tested with offline provider fixtures; existing exact-quote validation, 12 KB input limit, 1,200 output tokens, 20 attempts/day, timeouts and fallback preserved | Disabled; no actual generated answer or paid request. No local API key; hosted key presence not inspected. No approved endpoint established |
+| Portfolio | Current group MVP/database contribution and PR #6; current-main evidence links; employer research explicitly historical | Both apps load, but hosted portfolio still says Plan stage / generation not connected and links to old Build branch |
+| Permissions / ShiftBoard | Full account/role/import regressions, CSRF and same-session demotion pass using isolated accounts; browser signup/login/logout retained | Anonymous identity/admin APIs 401; protected pages redirect to login. No hosted account creation/admin import or role mutation |
+| Data | Real-model import 26 chunks, repeat zero, five versions; fresh-process and full isolated application restart preserve sources and answer | Five sources / 26 passages observed. No production import/restart/data change |
+| Browser / links | Skip-link keyboard activation, all four section links, contact destination; both pages at 1440, 390, 320 px without overflow; desktop/mobile portfolio screenshots inspected | Same navigation and width checks executed on hosted pages; all five source originals and public portfolio destinations HTTP 200 |
+| Version / setup | Dependencies, model hash checks and manual deployment instructions retained; evaluation command below added | Health has no deployed SHA. Historical deployed SHA is not independently confirmed now. Merge/CI does not deploy |
+
+**Before/after retrieval, same local corpus:** [complete passages, scores, IDs and URLs](../evidence/review3-followup/retrieval.json).
+This is a bounded recall improvement, not a new ranker or a general accuracy score.
+The previously missed evidence ranked fourth. Increasing the window also returns
+more redundant material and may increase provider input usage if later authorized;
+all hard input/output and attempt caps remain unchanged. No answer-specific rule,
+query rewrite, source edit, re-embedding or production reimport is required.
+
+| Question | Original top 3 | New top 4 / inspected support |
+|---|---|---|
+| Q1 MFA definition | Definition and barrier available | Definition retained; C02 terminology added |
+| Q2 urgent email | Delete / Recognize / Resist; no independent contact guidance | Adds C03 `:004`: obtain contact details from a verified website or contact the person another way |
+| Q3 password theft / phishable MFA | Barrier, definition, later resistant-authentication chunk; missing explicit vulnerability | Adds C05 `:003`: OTP/SMS susceptibility and phishing-resistant alternatives; both requested aspects now present |
+| Q4 account/device actions | Password and software-update evidence | Retains these; fourth passage is additional MFA context, not a synthesized two-action answer |
+| Q5 fabricated CVE | Guarded abstention | Same abstention; zero evidence/provider calls |
+
+Additional diagnostic questions covered independent verification, SMS versus security
+keys, blanket MFA protection and password reuse. Their relevant evidence is present;
+the cooking question abstains. These questions were selected after corpus inspection,
+not a blinded evaluation. SMS comparison still returns some irrelevant phishing
+background. Extractive responses quote whole passages; `supported=true` is a
+retrieval gate, not proof that every passage answers every clause. Real LLM semantic
+claim validation remains untested. Historical Review 2 statements that Q2/Q3 were
+fully covered are not a guarantee for current queries/platforms; the later missing
+passages and this exact before/after trace supersede those broad claims.
+
+Reproduce without provider calls or changes to an existing database:
+
+```sh
+.venv/bin/python scripts/evaluate_release.py --snapshots runtime/review2-sources --output /tmp/release-retrieval.json
+```
+
+Snapshots are retained public agency HTML outside Git; prepare them using the existing
+[import/setup instructions](../../deploy/README.md). Different fetched source revisions
+may yield different results; compare content hashes recorded in the evidence.
+
+**Actual checks and evidence:**
+
+- `python3 studio.py check`: Black/Pylint and **153 passed** (132 regressions,
+  18 cumulative contracts, 3 Chromium journeys). [Final log](../evidence/review3-followup/local-checks.txt).
+  The existing Starlette/httpx deprecation warning remains; no tests skipped.
+- New evaluator separately passed Black and `PYTHONPATH=. .venv/bin/pylint scripts/evaluate_release.py`.
+  Initial direct script lint failed on import path/comment placement; corrected and rerun.
+- [Isolated repeat/new-process evidence](../evidence/review3-followup/isolated-persistence.json)
+  and [two separate Uvicorn processes](../evidence/review3-followup/app-restart.json).
+- [Hosted five-query traces](../evidence/review3-followup/hosted-queries.json): five HTTP 200,
+  Q1–Q4 extractive, Q5 abstains; current hosted Q2/Q3 limitations remain.
+- [Public HTTP/citation checks](../evidence/review3-followup/hosted-http.json) and
+  [fresh local/hosted browser checks](../evidence/review3-followup/browser.json).
+  Initial sandbox network request failed DNS; authorized network rerun succeeded.
+- New PR Linux/Windows CI must be inspected on its exact pushed head. Local success
+  is not substituted for CI; the PR checks tab records that independent result.
+
+**Group case study correction:** With explicit owner permission, signed-in inspection
+of [current group record](https://github.com/kushalpatel71/is373-group-content-system/blob/main/docs/group-plan.md#verified-main-release-and-final-submission-links)
+and [PR #6](https://github.com/kushalpatel71/is373-group-content-system/pull/6)
+verified accepted Amman-authored database/revision/snapshot/integrity contributions,
+AI assistance, and deferred experimental retrieval. The group record identifies
+accepted commits `2367b5c` and `31d8327`, hosted code `74b4a81` and public guide #8.
+The public group app, health and guide API returned 200 now. Group historical test
+counts were inspected, not rerun here. PR #6 currently displays merged into its
+integration branch; the record's earlier closed-not-merged paragraph is historical.
+No private repository content or credentials are copied into this evidence folder.
+Instructor access to the private links remains unconfirmed.
+
+**Next / incomplete:** No deployment was performed. The owner explicitly prohibits
+production restarts without authorization; applying this release requires approval
+for a scoped app image update/recreation, preserving `deploy/data` and all other
+services. Follow the [existing deployment runbook](../../deploy/README.md), keep the
+previous image for rollback, record the deployed source SHA, and rerun hosted Q1–Q5
+and portfolio checks. No proxy, domain or deployment-pipeline change is needed.
+
+Actual LLM generation requires a privately configured OpenAI API project key with
+Responses access, model access/billing and explicit spending approval. Keep
+`RAG_GENERATION_ENABLED=0` until approved; configure `OPENAI_API_KEY` and
+`RAG_GENERATION_MODEL=gpt-5.6-luna` privately as documented. No key should be sent
+in chat. Official [model](https://developers.openai.com/api/docs/models/gpt-5.6-luna)
+and [Responses](https://developers.openai.com/api/reference/resources/responses/methods/create)
+documentation were reopened December 3 using the OpenAI Docs skill. Account access
+cannot be inferred from the documentation or a ChatGPT subscription. After separate
+approval, execute the opt-in hosted evaluation and manually inspect every claim and
+citation before marking generation complete. Peer feedback remains pending.
+
+**Canvas correction:** Add a dated update stating PR #10 merged, local retrieval
+coverage and portfolio improvements are verified, but deployment and real LLM
+verification remain pending. Do not label these improvements as hosted yet, and do
+not replace the submission with a claim of complete RAG generation.
 
 <a id="portfolio-release"></a>
 ### Review 3 — Checked Release
@@ -403,7 +512,7 @@ secret audit. No production database, environment or session data is committed.
   completed successfully for **both Linux and Windows**, verified December 2 Eastern.
   This follow-up documentation update records those completed results; see
   [latest PR checks](https://github.com/Singh01113/my-app-studio/pull/10/checks)
-  for subsequent documentation commits. The PR remains open; no merge or deployment performed.
+  for subsequent documentation commits. **Status correction, December 3:** the owner merged PR #10 into main as `b5caab9e31ea9538e9463e7d21362121184b870e`. No deployment was performed by this verification.
 - **Hosted:** Actual public HTTPS GETs, five API evaluation queries, two browser
   form submissions, citation inspection, anonymous protected GETs and portfolio
   keyboard/mobile checks. [HTTP log](../evidence/review3/hosted-http.json) and

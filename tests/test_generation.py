@@ -223,3 +223,30 @@ def test_document_injection_is_data_and_output_is_checked(indexed, monkeypatch):
         result["mode"] == "extractive"
         and result["fallback_reason"] == "invalid_citations"
     )
+
+
+def test_fourth_passage_citation_and_input_limits():
+    """The expanded evidence window permits citation four, but never five."""
+    evidence = [
+        {
+            "text": f"Verified source passage number {i}.",
+            "source": {"title": "Fixture", "archived": False},
+        }
+        for i in range(1, 5)
+    ]
+    body = generation.request_body("Explain the source", evidence, "fixture-model")
+    assert len(json.loads(body["input"][0]["content"])["passages"]) == 4
+    claims = [
+        {
+            "text": "The fourth source supports this fixture.",
+            "citations": [{"passage": 4, "quote": evidence[3]["text"]}],
+        }
+    ]
+    assert generation.decode_response(response_body(claims), evidence)[
+        "answer"
+    ].endswith("[4]")
+    with pytest.raises(generation.GenerationUnavailable):
+        generation.request_body("Explain", evidence + evidence[:1], "fixture-model")
+    evidence[0]["text"] = "x" * 12000
+    with pytest.raises(generation.GenerationUnavailable):
+        generation.request_body("Explain", evidence, "fixture-model")
