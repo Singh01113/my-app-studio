@@ -1,0 +1,146 @@
+{
+  "checked_at": "2026-12-03T00:08:40.349496+00:00",
+  "method": "TLS-verified curl GET; redirects followed; no production import performed",
+  "checks": [
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/",
+      "status": 200,
+      "final_url": "https://amman-app.134-209-120-185.sslip.io/",
+      "error": "",
+      "title": "ShiftBoard"
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/admin",
+      "status": 200,
+      "final_url": "https://amman-app.134-209-120-185.sslip.io/login",
+      "error": "",
+      "title": "Log in \u00b7 ShiftBoard"
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/api/admin",
+      "status": 401,
+      "final_url": "https://amman-app.134-209-120-185.sslip.io/api/admin",
+      "body": "{\"detail\":\"Please log in.\"}",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/api/me",
+      "status": 401,
+      "final_url": "https://amman-app.134-209-120-185.sslip.io/api/me",
+      "body": "{\"detail\":\"Please log in.\"}",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/assistant",
+      "status": 200,
+      "final_url": "https://amman-app.134-209-120-185.sslip.io/assistant",
+      "error": "",
+      "title": "Cybersecurity Knowledge Assistant \u00b7 Amman Singh"
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/dashboard",
+      "status": 200,
+      "final_url": "https://amman-app.134-209-120-185.sslip.io/login",
+      "error": "",
+      "title": "Log in \u00b7 ShiftBoard"
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/health",
+      "status": 200,
+      "final_url": "https://amman-app.134-209-120-185.sslip.io/health",
+      "body": "{\"status\":\"ok\",\"mode\":\"production\"}",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio",
+      "status": 200,
+      "final_url": "https://amman-app.134-209-120-185.sslip.io/portfolio",
+      "error": "",
+      "title": "Amman Singh \u00b7 Backend & Software Engineering"
+    },
+    {
+      "url": "https://amman-calc.134-209-120-185.sslip.io",
+      "status": 200,
+      "final_url": "https://amman-calc.134-209-120-185.sslip.io/",
+      "error": "",
+      "title": "IS373 Content Management System"
+    },
+    {
+      "url": "https://github.com/Singh01113",
+      "status": 200,
+      "final_url": "https://github.com/Singh01113",
+      "error": "",
+      "title": "Singh01113 \u00b7 GitHub"
+    },
+    {
+      "url": "https://github.com/Singh01113/my-app-studio",
+      "status": 200,
+      "final_url": "https://github.com/Singh01113/my-app-studio",
+      "error": "",
+      "title": "GitHub - Singh01113/my-app-studio \u00b7 GitHub"
+    },
+    {
+      "url": "https://github.com/Singh01113/my-app-studio/blob/codex/review-2-build/docs/projects/individual.md#rag-build",
+      "status": 200,
+      "final_url": "https://github.com/Singh01113/my-app-studio/blob/codex/review-2-build/docs/projects/individual.md#rag-build",
+      "error": "",
+      "title": "my-app-studio/docs/projects/individual.md at codex/review-2-build \u00b7 Singh01113/my-app-studio \u00b7 GitHub"
+    },
+    {
+      "url": "https://github.com/Singh01113/my-app-studio/blob/main/docs/projects/individual.md#employer-postings",
+      "status": 200,
+      "final_url": "https://github.com/Singh01113/my-app-studio/blob/main/docs/projects/individual.md#employer-postings",
+      "error": "",
+      "title": "my-app-studio/docs/projects/individual.md at main \u00b7 Singh01113/my-app-studio \u00b7 GitHub"
+    },
+    {
+      "url": "https://github.com/Singh01113/my-server-studio",
+      "status": 200,
+      "final_url": "https://github.com/Singh01113/my-server-studio",
+      "error": "",
+      "title": "GitHub - Singh01113/my-server-studio: IS373 Studio 1 - Calculator Deployment \u00b7 GitHub"
+    },
+    {
+      "url": "https://github.com/kushalpatel71/is373-group-content-system/pull/4",
+      "status": 404,
+      "final_url": "https://github.com/kushalpatel71/is373-group-content-system/pull/4",
+      "error": "",
+      "title": null
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+      "status": 200,
+      "final_url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+      "error": "",
+      "title": "Recognize and Report Phishing | CISA"
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world/turn-mfa",
+      "status": 200,
+      "final_url": "https://www.cisa.gov/secure-our-world/turn-mfa",
+      "error": "",
+      "title": "Turn On MFA | CISA"
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world/update-software",
+      "status": 200,
+      "final_url": "https://www.cisa.gov/secure-our-world/update-software",
+      "error": "",
+      "title": "Update Software | CISA"
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+      "status": 200,
+      "final_url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+      "error": "",
+      "title": "Use Strong Passwords | CISA"
+    },
+    {
+      "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+      "status": 200,
+      "final_url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+      "error": "",
+      "title": "Multi-Factor Authentication | NIST"
+    }
+  ]
+}

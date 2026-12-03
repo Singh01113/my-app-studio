@@ -170,3 +170,15 @@ as `373c55e`. Generation work therefore uses `codex/review-2-generation`; a new 
 is needed. Browser authentication is currently unavailable. The tested application
 revision `8f4fb63` was deployed with generation disabled; all five other containers
 retained their identity/start time/restart count/ports. No paid API call occurred.
+
+
+## Review 3 · Checked release (December 2, 2026 Eastern)
+
+Owner explicitly scoped release verification, necessary fixes, evidence, commit/push
+and PR. The [existing individual record](docs/projects/individual.md#rag-release)
+separates fresh local checks, observed GitHub CI and hosted checks. Only stale
+generation copy and two old-branch evidence links are corrected in templates.
+Research/Build history and LEARNING excerpts remain unchanged. No deployment,
+production import/restart, credentials or paid generation activation was performed.
+Full local regression rerun: 151 tests passed; hosted extraction/abstention works,
+with documented Q2/Q3 coverage and peer/version/production-restart limitations.
