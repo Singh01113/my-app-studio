@@ -182,3 +182,9 @@ Research/Build history and LEARNING excerpts remain unchanged. No deployment,
 production import/restart, credentials or paid generation activation was performed.
 Full local regression rerun: 151 tests passed; hosted extraction/abstention works,
 with documented Q2/Q3 coverage and peer/version/production-restart limitations.
+
+[Review 3 PR #10](https://github.com/Singh01113/my-app-studio/pull/10) is open.
+Application/evidence commit `70470baebf98fd953d501f4106ca083cbacb30fe` passed
+both Linux and Windows in [workflow 47001756131](https://github.com/Singh01113/my-app-studio/actions/runs/47001756131).
+This documentation follow-up records those results; latest PR checks apply to
+subsequent evidence-only commits. No merge or deployment performed.

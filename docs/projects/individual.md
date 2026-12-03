@@ -67,7 +67,7 @@ or independently establish every self-reported skill/contribution.
 | Tab from page start, then Enter; expect visible skip link and main anchor | Visible brown focus outline; Enter changed URL to `#main` | Pass, AI browser observation |
 | Activate Work, About, Skills, Contact | Each changed to the corresponding section anchor | Pass, actual browser interactions |
 | Inspect mobile work section | Measured `innerWidth=390`, `scrollWidth=390`, height 844; screenshot inspection showed readable stacked cards and no horizontal clipping | Pass at that viewport; not a comprehensive accessibility audit |
-| Open individual application/evidence links | ShiftBoard, assistant, calculator, app/server repositories, profile, old trace and employer-record URLs returned 200 | Pass HTTP; assistant opened and exercised in browser |
+| Open individual application/evidence links | ShiftBoard, assistant, calculator, app/server repositories, profile, old trace and employer-record URLs returned 200 | Pass HTTP; assistant exercised in browser; calculator destination also opened and showed its input controls |
 | Open group contribution | Anonymous GET returned 404; signed-in owner browser opened merged [group PR #4](https://github.com/kushalpatel71/is373-group-content-system/pull/4) with the documented Plan contribution | Access-limited, not publicly accessible; instructor needs repository access |
 | Check contact | GitHub profile is the only contact destination; 200 and correct `Singh01113` account URL | Pass; no email/LinkedIn/resume invented |
 | Inspect unfinished scope | Scheduling/messaging and group implementation are labeled unbuilt/Plan; hosted RAG card incorrectly says generation is “not yet connected” | Copy defect corrected locally; not deployed in this release check |
@@ -397,7 +397,13 @@ secret audit. No production database, environment or session data is committed.
   [workflow 44640631475](https://github.com/Singh01113/my-app-studio/actions/runs/44640631475).
   This historical CI result was inspected today, not rerun today.
   [GitHub inspection evidence](../evidence/review3/github-checks.json).
-  Release PR/CI publication is recorded below after actual creation.
+  Release application/evidence commit `70470baebf98fd953d501f4106ca083cbacb30fe`
+  was pushed over SSH and published in [PR #10](https://github.com/Singh01113/my-app-studio/pull/10).
+  Its new [workflow 47001756131](https://github.com/Singh01113/my-app-studio/actions/runs/47001756131)
+  completed successfully for **both Linux and Windows**, verified December 2 Eastern.
+  This follow-up documentation update records those completed results; see
+  [latest PR checks](https://github.com/Singh01113/my-app-studio/pull/10/checks)
+  for subsequent documentation commits. The PR remains open; no merge or deployment performed.
 - **Hosted:** Actual public HTTPS GETs, five API evaluation queries, two browser
   form submissions, citation inspection, anonymous protected GETs and portfolio
   keyboard/mobile checks. [HTTP log](../evidence/review3/hosted-http.json) and
