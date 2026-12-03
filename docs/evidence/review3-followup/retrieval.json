@@ -1,0 +1,1336 @@
+{
+  "checked_at": "2026-12-03T05:40:51.735990+00:00",
+  "method": "Same real pinned MiniLM model, retained CISA/NIST snapshots, isolated SQLite. Original top-3 versus top-4; unchanged cosine ranking and thresholds. Generation forced off. Raw before neighbors are not answers for guarded unsupported questions. Additional questions were chosen after corpus inspection, not a blinded evaluation.",
+  "first_import": [
+    {
+      "document": "C01",
+      "version": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+      "added_chunks": 7
+    },
+    {
+      "document": "C02",
+      "version": "C02:381d8ef5620aa5735db84776337a714f7204e2f2813640d68702698aff4adec6",
+      "added_chunks": 4
+    },
+    {
+      "document": "C03",
+      "version": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+      "added_chunks": 5
+    },
+    {
+      "document": "C04",
+      "version": "C04:63a29f54ca28ce111ec483893030366793d830671af422e50830224de7d3470f",
+      "added_chunks": 5
+    },
+    {
+      "document": "C05",
+      "version": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+      "added_chunks": 5
+    }
+  ],
+  "repeat_import": [
+    {
+      "document": "C01",
+      "version": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+      "added_chunks": 0
+    },
+    {
+      "document": "C02",
+      "version": "C02:381d8ef5620aa5735db84776337a714f7204e2f2813640d68702698aff4adec6",
+      "added_chunks": 0
+    },
+    {
+      "document": "C03",
+      "version": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+      "added_chunks": 0
+    },
+    {
+      "document": "C04",
+      "version": "C04:63a29f54ca28ce111ec483893030366793d830671af422e50830224de7d3470f",
+      "added_chunks": 0
+    },
+    {
+      "document": "C05",
+      "version": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+      "added_chunks": 0
+    }
+  ],
+  "sources": [
+    {
+      "title": "Use Strong Passwords",
+      "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+      "id": "C01",
+      "agency": "CISA",
+      "archived": true,
+      "source_date": null,
+      "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+      "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+      "accessed_at": "2026-12-03T05:40:51.158140+00:00",
+      "chunks": 7
+    },
+    {
+      "title": "Turn On MFA",
+      "url": "https://www.cisa.gov/secure-our-world/turn-mfa",
+      "id": "C02",
+      "agency": "CISA",
+      "archived": true,
+      "source_date": null,
+      "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+      "content_hash": "381d8ef5620aa5735db84776337a714f7204e2f2813640d68702698aff4adec6",
+      "accessed_at": "2026-12-03T05:40:51.169758+00:00",
+      "chunks": 4
+    },
+    {
+      "title": "Recognize and Report Phishing",
+      "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+      "id": "C03",
+      "agency": "CISA",
+      "archived": true,
+      "source_date": null,
+      "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+      "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+      "accessed_at": "2026-12-03T05:40:51.181080+00:00",
+      "chunks": 5
+    },
+    {
+      "title": "Update Software",
+      "url": "https://www.cisa.gov/secure-our-world/update-software",
+      "id": "C04",
+      "agency": "CISA",
+      "archived": true,
+      "source_date": null,
+      "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+      "content_hash": "63a29f54ca28ce111ec483893030366793d830671af422e50830224de7d3470f",
+      "accessed_at": "2026-12-03T05:40:51.192308+00:00",
+      "chunks": 5
+    },
+    {
+      "title": "Multi-Factor Authentication",
+      "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+      "id": "C05",
+      "agency": "NIST",
+      "archived": false,
+      "source_date": "2026-01-05",
+      "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+      "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+      "accessed_at": "2026-12-03T05:40:51.203399+00:00",
+      "chunks": 5
+    }
+  ],
+  "results": [
+    {
+      "question": "What does multi-factor authentication (MFA) mean?",
+      "before_top3_evidence": [
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:000",
+          "heading": "What is Multi-Factor Authentication (MFA)?",
+          "text": "Passwords alone are not effective in securing your most sensitive business assets, as they have become too easy for threat actors to access. MFA is an important security enhancement that requires a user to verify their identity by providing more than just a username and password. It requires a user to provide a combination of two or more of the following: something you know (like a password or PIN) something you have (like a smart card or security key) something you are (like your fingerprint or face)",
+          "tokens": 100,
+          "score": 0.8861622823843051,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        },
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:002",
+          "heading": "How does MFA Protect My Business From this Threat?",
+          "text": "If a password is compromised, MFA creates a second barrier that makes it much harder for the threat actor to access your systems and data.",
+          "tokens": 27,
+          "score": 0.8167950267322328,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        },
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:004",
+          "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+          "text": "as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+          "tokens": 101,
+          "score": 0.7154756832331038,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        }
+      ],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "unavailable",
+        "fallback_reason": "disabled",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "What does multi-factor authentication (MFA) mean?",
+        "answer": "Relevant source excerpts (check the passages for the scope of your question):\n\n[1] Passwords alone are not effective in securing your most sensitive business assets, as they have become too easy for threat actors to access. MFA is an important security enhancement that requires a user to verify their identity by providing more than just a username and password. It requires a user to provide a combination of two or more of the following: something you know (like a password or PIN) something you have (like a smart card or security key) something you are (like your fingerprint or face)\n\n[2] If a password is compromised, MFA creates a second barrier that makes it much harder for the threat actor to access your systems and data.\n\n[3] as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.\n\n[4] It may be called two-factor authentication, two-step authentication or similar.",
+        "evidence": [
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:000",
+            "heading": "What is Multi-Factor Authentication (MFA)?",
+            "text": "Passwords alone are not effective in securing your most sensitive business assets, as they have become too easy for threat actors to access. MFA is an important security enhancement that requires a user to verify their identity by providing more than just a username and password. It requires a user to provide a combination of two or more of the following: something you know (like a password or PIN) something you have (like a smart card or security key) something you are (like your fingerprint or face)",
+            "tokens": 100,
+            "score": 0.8861622823843051,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:002",
+            "heading": "How does MFA Protect My Business From this Threat?",
+            "text": "If a password is compromised, MFA creates a second barrier that makes it much harder for the threat actor to access your systems and data.",
+            "tokens": 27,
+            "score": 0.8167950267322328,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:004",
+            "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+            "text": "as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+            "tokens": 101,
+            "score": 0.7154756832331038,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C02:381d8ef5620aa5735db84776337a714f7204e2f2813640d68702698aff4adec6:002",
+            "heading": "2. Look for and turn on MFA",
+            "text": "It may be called two-factor authentication, two-step authentication or similar.",
+            "tokens": 16,
+            "score": 0.698762685713372,
+            "source": {
+              "title": "Turn On MFA",
+              "url": "https://www.cisa.gov/secure-our-world/turn-mfa",
+              "id": "C02",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "381d8ef5620aa5735db84776337a714f7204e2f2813640d68702698aff4adec6",
+              "accessed_at": "2026-12-03T05:40:51.169758+00:00"
+            }
+          }
+        ],
+        "supported": true,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 3.76
+      }
+    },
+    {
+      "question": "An urgent email asks me to sign in. What should I do before using its link?",
+      "before_top3_evidence": [
+        {
+          "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:003",
+          "heading": "3. Delete",
+          "text": "Delete the message. Don\u2019t reply or click on any attachment or link, including any \u201cunsubscribe\u201d link. Just delete .",
+          "tokens": 32,
+          "score": 0.5108586966218784,
+          "source": {
+            "title": "Recognize and Report Phishing",
+            "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+            "id": "C03",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+            "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+          }
+        },
+        {
+          "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:001",
+          "heading": "1. Recognize",
+          "text": "Look for these common signs: Urgent or emotionally appealing language, especially messages that claim dire consequences for not responding immediately Requests to send personal and financial information Untrusted shortened URLs Incorrect email addresses or links, like amaz a n.com A common sign used to be poor grammar or misspellings although in the era of artificial intelligence (AI) some emails will now have perfect grammar and spelling, so look out for the other signs.",
+          "tokens": 88,
+          "score": 0.5047993617148778,
+          "source": {
+            "title": "Recognize and Report Phishing",
+            "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+            "id": "C03",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+            "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+          }
+        },
+        {
+          "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:002",
+          "heading": "2. Resist",
+          "text": "If you suspect phishing, resist the temptation to click on links or attachments that seem too good to be true and may be trying to access your personal information. Instead, report the phish to protect yourself and others. Typically, you\u2019ll find options to report near the person\u2019s email address or username. You can also report via the \u201creport spam\u201d button in the toolbar or settings.",
+          "tokens": 84,
+          "score": 0.47380616324524416,
+          "source": {
+            "title": "Recognize and Report Phishing",
+            "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+            "id": "C03",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+            "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+          }
+        }
+      ],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "unavailable",
+        "fallback_reason": "disabled",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "An urgent email asks me to sign in. What should I do before using its link?",
+        "answer": "Relevant source excerpts (check the passages for the scope of your question):\n\n[1] Delete the message. Don\u2019t reply or click on any attachment or link, including any \u201cunsubscribe\u201d link. Just delete .\n\n[2] Look for these common signs: Urgent or emotionally appealing language, especially messages that claim dire consequences for not responding immediately Requests to send personal and financial information Untrusted shortened URLs Incorrect email addresses or links, like amaz a n.com A common sign used to be poor grammar or misspellings although in the era of artificial intelligence (AI) some emails will now have perfect grammar and spelling, so look out for the other signs.\n\n[3] If you suspect phishing, resist the temptation to click on links or attachments that seem too good to be true and may be trying to access your personal information. Instead, report the phish to protect yourself and others. Typically, you\u2019ll find options to report near the person\u2019s email address or username. You can also report via the \u201creport spam\u201d button in the toolbar or settings.\n\n[4] However, if you think it could be real, don't click on any link or call any number in the message. Look up another way to contact the company or person directly: Go to the company's website and capture their contact information from the verified website. Search for the site in your web browser or type the address yourself if you\u2019re sure you know it. Use another way to reach the person to confirm whether they contacted you. For example, if you get a strange message from your friend on Facebook, and you have their phone number, text or call them to ask if they sent the message.",
+        "evidence": [
+          {
+            "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:003",
+            "heading": "3. Delete",
+            "text": "Delete the message. Don\u2019t reply or click on any attachment or link, including any \u201cunsubscribe\u201d link. Just delete .",
+            "tokens": 32,
+            "score": 0.5108586966218784,
+            "source": {
+              "title": "Recognize and Report Phishing",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+              "id": "C03",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+              "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+            }
+          },
+          {
+            "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:001",
+            "heading": "1. Recognize",
+            "text": "Look for these common signs: Urgent or emotionally appealing language, especially messages that claim dire consequences for not responding immediately Requests to send personal and financial information Untrusted shortened URLs Incorrect email addresses or links, like amaz a n.com A common sign used to be poor grammar or misspellings although in the era of artificial intelligence (AI) some emails will now have perfect grammar and spelling, so look out for the other signs.",
+            "tokens": 88,
+            "score": 0.5047993617148778,
+            "source": {
+              "title": "Recognize and Report Phishing",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+              "id": "C03",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+              "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+            }
+          },
+          {
+            "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:002",
+            "heading": "2. Resist",
+            "text": "If you suspect phishing, resist the temptation to click on links or attachments that seem too good to be true and may be trying to access your personal information. Instead, report the phish to protect yourself and others. Typically, you\u2019ll find options to report near the person\u2019s email address or username. You can also report via the \u201creport spam\u201d button in the toolbar or settings.",
+            "tokens": 84,
+            "score": 0.47380616324524416,
+            "source": {
+              "title": "Recognize and Report Phishing",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+              "id": "C03",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+              "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+            }
+          },
+          {
+            "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:004",
+            "heading": "If a message looks suspicious, it's probably phishing.",
+            "text": "However, if you think it could be real, don't click on any link or call any number in the message. Look up another way to contact the company or person directly: Go to the company's website and capture their contact information from the verified website. Search for the site in your web browser or type the address yourself if you\u2019re sure you know it. Use another way to reach the person to confirm whether they contacted you. For example, if you get a strange message from your friend on Facebook, and you have their phone number, text or call them to ask if they sent the message.",
+            "tokens": 124,
+            "score": 0.46210262519775425,
+            "source": {
+              "title": "Recognize and Report Phishing",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+              "id": "C03",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+              "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+            }
+          }
+        ],
+        "supported": true,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 4.18
+      }
+    },
+    {
+      "question": "Why can MFA help after password theft, and can MFA itself be phished?",
+      "before_top3_evidence": [
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:002",
+          "heading": "How does MFA Protect My Business From this Threat?",
+          "text": "If a password is compromised, MFA creates a second barrier that makes it much harder for the threat actor to access your systems and data.",
+          "tokens": 27,
+          "score": 0.7623833495548202,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        },
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:000",
+          "heading": "What is Multi-Factor Authentication (MFA)?",
+          "text": "Passwords alone are not effective in securing your most sensitive business assets, as they have become too easy for threat actors to access. MFA is an important security enhancement that requires a user to verify their identity by providing more than just a username and password. It requires a user to provide a combination of two or more of the following: something you know (like a password or PIN) something you have (like a smart card or security key) something you are (like your fingerprint or face)",
+          "tokens": 100,
+          "score": 0.6997166003860625,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        },
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:004",
+          "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+          "text": "as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+          "tokens": 101,
+          "score": 0.6535337356328766,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        }
+      ],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "unavailable",
+        "fallback_reason": "disabled",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "Why can MFA help after password theft, and can MFA itself be phished?",
+        "answer": "Relevant source excerpts (check the passages for the scope of your question):\n\n[1] If a password is compromised, MFA creates a second barrier that makes it much harder for the threat actor to access your systems and data.\n\n[2] Passwords alone are not effective in securing your most sensitive business assets, as they have become too easy for threat actors to access. MFA is an important security enhancement that requires a user to verify their identity by providing more than just a username and password. It requires a user to provide a combination of two or more of the following: something you know (like a password or PIN) something you have (like a smart card or security key) something you are (like your fingerprint or face)\n\n[3] as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.\n\n[4] Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or",
+        "evidence": [
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:002",
+            "heading": "How does MFA Protect My Business From this Threat?",
+            "text": "If a password is compromised, MFA creates a second barrier that makes it much harder for the threat actor to access your systems and data.",
+            "tokens": 27,
+            "score": 0.7623833495548202,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:000",
+            "heading": "What is Multi-Factor Authentication (MFA)?",
+            "text": "Passwords alone are not effective in securing your most sensitive business assets, as they have become too easy for threat actors to access. MFA is an important security enhancement that requires a user to verify their identity by providing more than just a username and password. It requires a user to provide a combination of two or more of the following: something you know (like a password or PIN) something you have (like a smart card or security key) something you are (like your fingerprint or face)",
+            "tokens": 100,
+            "score": 0.6997166003860625,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:004",
+            "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+            "text": "as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+            "tokens": 101,
+            "score": 0.6535337356328766,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:003",
+            "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+            "text": "Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or",
+            "tokens": 200,
+            "score": 0.6407221423411806,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          }
+        ],
+        "supported": true,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 4.2
+      }
+    },
+    {
+      "question": "Give two actions from these documents that reduce account or device risk, citing each.",
+      "before_top3_evidence": [
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:003",
+          "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+          "text": "Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or",
+          "tokens": 200,
+          "score": 0.36678425087416455,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        },
+        {
+          "id": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de:004",
+          "heading": "3. Make them unique",
+          "text": "Use a different strong password for each account. For example: Bank: k8dfh8c@Pfv0gB2 Email account: legal tiny facility freehand probable enamel Social media account: e246gs%mFs#3tv6",
+          "tokens": 52,
+          "score": 0.3328056907623884,
+          "source": {
+            "title": "Use Strong Passwords",
+            "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+            "id": "C01",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+            "accessed_at": "2026-12-03T05:40:51.158140+00:00"
+          }
+        },
+        {
+          "id": "C04:63a29f54ca28ce111ec483893030366793d830671af422e50830224de7d3470f:004",
+          "heading": "Why It\u2019s So Important to Update Promptly",
+          "text": "If a criminal gets into our devices through a security flaw, they will look for sensitive information to exploit. Technology providers issue software updates to \"patch\u201d security weak spots as quickly as they can. If we don\u2019t install them, they can\u2019t protect us! Software updates can also: Fix bugs Improve performance Add features that can enhance our experience",
+          "tokens": 70,
+          "score": 0.2984509814189431,
+          "source": {
+            "title": "Update Software",
+            "url": "https://www.cisa.gov/secure-our-world/update-software",
+            "id": "C04",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "63a29f54ca28ce111ec483893030366793d830671af422e50830224de7d3470f",
+            "accessed_at": "2026-12-03T05:40:51.192308+00:00"
+          }
+        }
+      ],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "unavailable",
+        "fallback_reason": "disabled",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "Give two actions from these documents that reduce account or device risk, citing each.",
+        "answer": "Relevant source excerpts (check the passages for the scope of your question):\n\n[1] Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or\n\n[2] Use a different strong password for each account. For example: Bank: k8dfh8c@Pfv0gB2 Email account: legal tiny facility freehand probable enamel Social media account: e246gs%mFs#3tv6\n\n[3] If a criminal gets into our devices through a security flaw, they will look for sensitive information to exploit. Technology providers issue software updates to \"patch\u201d security weak spots as quickly as they can. If we don\u2019t install them, they can\u2019t protect us! Software updates can also: Fix bugs Improve performance Add features that can enhance our experience\n\n[4] as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+        "evidence": [
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:003",
+            "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+            "text": "Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or",
+            "tokens": 200,
+            "score": 0.36678425087416455,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de:004",
+            "heading": "3. Make them unique",
+            "text": "Use a different strong password for each account. For example: Bank: k8dfh8c@Pfv0gB2 Email account: legal tiny facility freehand probable enamel Social media account: e246gs%mFs#3tv6",
+            "tokens": 52,
+            "score": 0.3328056907623884,
+            "source": {
+              "title": "Use Strong Passwords",
+              "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+              "id": "C01",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+              "accessed_at": "2026-12-03T05:40:51.158140+00:00"
+            }
+          },
+          {
+            "id": "C04:63a29f54ca28ce111ec483893030366793d830671af422e50830224de7d3470f:004",
+            "heading": "Why It\u2019s So Important to Update Promptly",
+            "text": "If a criminal gets into our devices through a security flaw, they will look for sensitive information to exploit. Technology providers issue software updates to \"patch\u201d security weak spots as quickly as they can. If we don\u2019t install them, they can\u2019t protect us! Software updates can also: Fix bugs Improve performance Add features that can enhance our experience",
+            "tokens": 70,
+            "score": 0.2984509814189431,
+            "source": {
+              "title": "Update Software",
+              "url": "https://www.cisa.gov/secure-our-world/update-software",
+              "id": "C04",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "63a29f54ca28ce111ec483893030366793d830671af422e50830224de7d3470f",
+              "accessed_at": "2026-12-03T05:40:51.192308+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:004",
+            "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+            "text": "as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+            "tokens": 101,
+            "score": 0.29104091488717954,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          }
+        ],
+        "supported": true,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 4.27
+      }
+    },
+    {
+      "question": "What is the CVSS score and fixed version for CVE-2026-99999?",
+      "before_top3_evidence": [],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "not_attempted",
+        "fallback_reason": null,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "What is the CVSS score and fixed version for CVE-2026-99999?",
+        "answer": "The imported sources do not establish the requested current, vulnerability-specific, or out-of-scope facts. I cannot answer this from this corpus.",
+        "evidence": [],
+        "supported": false,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 0.19
+      }
+    },
+    {
+      "question": "How should I verify a suspicious message without following its link?",
+      "before_top3_evidence": [
+        {
+          "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:004",
+          "heading": "If a message looks suspicious, it's probably phishing.",
+          "text": "However, if you think it could be real, don't click on any link or call any number in the message. Look up another way to contact the company or person directly: Go to the company's website and capture their contact information from the verified website. Search for the site in your web browser or type the address yourself if you\u2019re sure you know it. Use another way to reach the person to confirm whether they contacted you. For example, if you get a strange message from your friend on Facebook, and you have their phone number, text or call them to ask if they sent the message.",
+          "tokens": 124,
+          "score": 0.6154811796499249,
+          "source": {
+            "title": "Recognize and Report Phishing",
+            "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+            "id": "C03",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+            "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+          }
+        },
+        {
+          "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:002",
+          "heading": "2. Resist",
+          "text": "If you suspect phishing, resist the temptation to click on links or attachments that seem too good to be true and may be trying to access your personal information. Instead, report the phish to protect yourself and others. Typically, you\u2019ll find options to report near the person\u2019s email address or username. You can also report via the \u201creport spam\u201d button in the toolbar or settings.",
+          "tokens": 84,
+          "score": 0.4968756182375016,
+          "source": {
+            "title": "Recognize and Report Phishing",
+            "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+            "id": "C03",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+            "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+          }
+        },
+        {
+          "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:003",
+          "heading": "3. Delete",
+          "text": "Delete the message. Don\u2019t reply or click on any attachment or link, including any \u201cunsubscribe\u201d link. Just delete .",
+          "tokens": 32,
+          "score": 0.4877514902726594,
+          "source": {
+            "title": "Recognize and Report Phishing",
+            "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+            "id": "C03",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+            "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+          }
+        }
+      ],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "unavailable",
+        "fallback_reason": "disabled",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "How should I verify a suspicious message without following its link?",
+        "answer": "Relevant source excerpts (check the passages for the scope of your question):\n\n[1] However, if you think it could be real, don't click on any link or call any number in the message. Look up another way to contact the company or person directly: Go to the company's website and capture their contact information from the verified website. Search for the site in your web browser or type the address yourself if you\u2019re sure you know it. Use another way to reach the person to confirm whether they contacted you. For example, if you get a strange message from your friend on Facebook, and you have their phone number, text or call them to ask if they sent the message.\n\n[2] If you suspect phishing, resist the temptation to click on links or attachments that seem too good to be true and may be trying to access your personal information. Instead, report the phish to protect yourself and others. Typically, you\u2019ll find options to report near the person\u2019s email address or username. You can also report via the \u201creport spam\u201d button in the toolbar or settings.\n\n[3] Delete the message. Don\u2019t reply or click on any attachment or link, including any \u201cunsubscribe\u201d link. Just delete .\n\n[4] Look for these common signs: Urgent or emotionally appealing language, especially messages that claim dire consequences for not responding immediately Requests to send personal and financial information Untrusted shortened URLs Incorrect email addresses or links, like amaz a n.com A common sign used to be poor grammar or misspellings although in the era of artificial intelligence (AI) some emails will now have perfect grammar and spelling, so look out for the other signs.",
+        "evidence": [
+          {
+            "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:004",
+            "heading": "If a message looks suspicious, it's probably phishing.",
+            "text": "However, if you think it could be real, don't click on any link or call any number in the message. Look up another way to contact the company or person directly: Go to the company's website and capture their contact information from the verified website. Search for the site in your web browser or type the address yourself if you\u2019re sure you know it. Use another way to reach the person to confirm whether they contacted you. For example, if you get a strange message from your friend on Facebook, and you have their phone number, text or call them to ask if they sent the message.",
+            "tokens": 124,
+            "score": 0.6154811796499249,
+            "source": {
+              "title": "Recognize and Report Phishing",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+              "id": "C03",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+              "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+            }
+          },
+          {
+            "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:002",
+            "heading": "2. Resist",
+            "text": "If you suspect phishing, resist the temptation to click on links or attachments that seem too good to be true and may be trying to access your personal information. Instead, report the phish to protect yourself and others. Typically, you\u2019ll find options to report near the person\u2019s email address or username. You can also report via the \u201creport spam\u201d button in the toolbar or settings.",
+            "tokens": 84,
+            "score": 0.4968756182375016,
+            "source": {
+              "title": "Recognize and Report Phishing",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+              "id": "C03",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+              "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+            }
+          },
+          {
+            "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:003",
+            "heading": "3. Delete",
+            "text": "Delete the message. Don\u2019t reply or click on any attachment or link, including any \u201cunsubscribe\u201d link. Just delete .",
+            "tokens": 32,
+            "score": 0.4877514902726594,
+            "source": {
+              "title": "Recognize and Report Phishing",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+              "id": "C03",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+              "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+            }
+          },
+          {
+            "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:001",
+            "heading": "1. Recognize",
+            "text": "Look for these common signs: Urgent or emotionally appealing language, especially messages that claim dire consequences for not responding immediately Requests to send personal and financial information Untrusted shortened URLs Incorrect email addresses or links, like amaz a n.com A common sign used to be poor grammar or misspellings although in the era of artificial intelligence (AI) some emails will now have perfect grammar and spelling, so look out for the other signs.",
+            "tokens": 88,
+            "score": 0.4395025708362851,
+            "source": {
+              "title": "Recognize and Report Phishing",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+              "id": "C03",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+              "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+            }
+          }
+        ],
+        "supported": true,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 3.74
+      }
+    },
+    {
+      "question": "Are SMS codes as phishing resistant as security keys?",
+      "before_top3_evidence": [
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:004",
+          "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+          "text": "as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+          "tokens": 101,
+          "score": 0.5261303027090692,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        },
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:001",
+          "heading": "Protecting Your Business from a Common Cyber Threat: Phishing",
+          "text": "Due to their effectiveness and simplicity to carry out, phishing attacks have rapidly become the tool of choice for cyber criminals. But what is phishing? Phishing refers to a variety of attacks that are intended to convince you to hand over sensitive information to an imposter. These attacks can come in many forms\u2014most commonly in the form of a convincing email, text message, or social media message. What are they seeking? They\u2019re looking for financial gain and your account credentials, such as your password, pin, or one-time passcodes.",
+          "tokens": 112,
+          "score": 0.5261177342475427,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        },
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:003",
+          "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+          "text": "Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or",
+          "tokens": 200,
+          "score": 0.52060471655764,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        }
+      ],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "unavailable",
+        "fallback_reason": "disabled",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "Are SMS codes as phishing resistant as security keys?",
+        "answer": "Relevant source excerpts (check the passages for the scope of your question):\n\n[1] as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.\n\n[2] Due to their effectiveness and simplicity to carry out, phishing attacks have rapidly become the tool of choice for cyber criminals. But what is phishing? Phishing refers to a variety of attacks that are intended to convince you to hand over sensitive information to an imposter. These attacks can come in many forms\u2014most commonly in the form of a convincing email, text message, or social media message. What are they seeking? They\u2019re looking for financial gain and your account credentials, such as your password, pin, or one-time passcodes.\n\n[3] Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or\n\n[4] Phishing occurs when criminals try to get us to open harmful links, emails or attachments that could request our personal information or infect our devices. Phishing messages or \u201cbait\u201d usually come in the form of an email, text, direct message on social media or phone call. These messages are often designed to look like they come from a trusted person or organization, to get us to respond.",
+        "evidence": [
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:004",
+            "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+            "text": "as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+            "tokens": 101,
+            "score": 0.5261303027090692,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:001",
+            "heading": "Protecting Your Business from a Common Cyber Threat: Phishing",
+            "text": "Due to their effectiveness and simplicity to carry out, phishing attacks have rapidly become the tool of choice for cyber criminals. But what is phishing? Phishing refers to a variety of attacks that are intended to convince you to hand over sensitive information to an imposter. These attacks can come in many forms\u2014most commonly in the form of a convincing email, text message, or social media message. What are they seeking? They\u2019re looking for financial gain and your account credentials, such as your password, pin, or one-time passcodes.",
+            "tokens": 112,
+            "score": 0.5261177342475427,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:003",
+            "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+            "text": "Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or",
+            "tokens": 200,
+            "score": 0.52060471655764,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C03:fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d:000",
+            "heading": "Don\u2019t Take the Bait",
+            "text": "Phishing occurs when criminals try to get us to open harmful links, emails or attachments that could request our personal information or infect our devices. Phishing messages or \u201cbait\u201d usually come in the form of an email, text, direct message on social media or phone call. These messages are often designed to look like they come from a trusted person or organization, to get us to respond.",
+            "tokens": 80,
+            "score": 0.4473021503769765,
+            "source": {
+              "title": "Recognize and Report Phishing",
+              "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+              "id": "C03",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "fd6ced2ea3229794e06dde2cb86bf4a413c77ba48e8e64d89c74e836be00d46d",
+              "accessed_at": "2026-12-03T05:40:51.181080+00:00"
+            }
+          }
+        ],
+        "supported": true,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 3.5
+      }
+    },
+    {
+      "question": "Does MFA stop every phishing attack?",
+      "before_top3_evidence": [
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:004",
+          "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+          "text": "as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+          "tokens": 101,
+          "score": 0.6817884931980761,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        },
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:002",
+          "heading": "How does MFA Protect My Business From this Threat?",
+          "text": "If a password is compromised, MFA creates a second barrier that makes it much harder for the threat actor to access your systems and data.",
+          "tokens": 27,
+          "score": 0.6644830845382771,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        },
+        {
+          "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:003",
+          "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+          "text": "Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or",
+          "tokens": 200,
+          "score": 0.6536292831009801,
+          "source": {
+            "title": "Multi-Factor Authentication",
+            "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+            "id": "C05",
+            "agency": "NIST",
+            "archived": false,
+            "source_date": "2026-01-05",
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+            "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+          }
+        }
+      ],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "unavailable",
+        "fallback_reason": "disabled",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "Does MFA stop every phishing attack?",
+        "answer": "Relevant source excerpts (check the passages for the scope of your question):\n\n[1] as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.\n\n[2] If a password is compromised, MFA creates a second barrier that makes it much harder for the threat actor to access your systems and data.\n\n[3] Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or\n\n[4] Due to their effectiveness and simplicity to carry out, phishing attacks have rapidly become the tool of choice for cyber criminals. But what is phishing? Phishing refers to a variety of attacks that are intended to convince you to hand over sensitive information to an imposter. These attacks can come in many forms\u2014most commonly in the form of a convincing email, text message, or social media message. What are they seeking? They\u2019re looking for financial gain and your account credentials, such as your password, pin, or one-time passcodes.",
+        "evidence": [
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:004",
+            "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+            "text": "as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or at least offering, phishing resistant authenticators. Individuals should explore the security settings for their more sensitive online accounts to see if phishing resistant authenticators are available and make use of them if they are. In reality, these tools are often easier, faster, and more convenient than the MFA \u2013 such as SMS text codes \u2013 they may currently be using.",
+            "tokens": 101,
+            "score": 0.6817884931980761,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:002",
+            "heading": "How does MFA Protect My Business From this Threat?",
+            "text": "If a password is compromised, MFA creates a second barrier that makes it much harder for the threat actor to access your systems and data.",
+            "tokens": 27,
+            "score": 0.6644830845382771,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:003",
+            "heading": "Taking MFA to the Next Level: Phishing-Resistant Authentication",
+            "text": "Enabling MFA on all accounts that offer it is essential for reducing the cybersecurity risks to your business. However, some forms of MFA are more secure than others\u2013 as some forms of MFA can be susceptible to phishing threats such as One Time Pins (OTPs) and SMS based codes. FIDO authenticators paired with W3C\u2019s Web Authentication API are the most common form of phishing resistant authenticators widely available today. These can take the form of separate hardware keys or be embedded directly into platforms (for example your phone or laptop). Availability, practicality, and security of these \u201cplatform authenticators\u201d increasingly puts strong, phishing resistant authenticators into user\u2019s hands without the need for additional devices or dongles. Not every transaction requires phishing resistant authentication. However, for applications that protect sensitive information (such as health information or PII data) or for users that have elevated privileges (such as admins or security personnel) organizations should be enforcing, or",
+            "tokens": 200,
+            "score": 0.6536292831009801,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          },
+          {
+            "id": "C05:7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508:001",
+            "heading": "Protecting Your Business from a Common Cyber Threat: Phishing",
+            "text": "Due to their effectiveness and simplicity to carry out, phishing attacks have rapidly become the tool of choice for cyber criminals. But what is phishing? Phishing refers to a variety of attacks that are intended to convince you to hand over sensitive information to an imposter. These attacks can come in many forms\u2014most commonly in the form of a convincing email, text message, or social media message. What are they seeking? They\u2019re looking for financial gain and your account credentials, such as your password, pin, or one-time passcodes.",
+            "tokens": 112,
+            "score": 0.5716636008631323,
+            "source": {
+              "title": "Multi-Factor Authentication",
+              "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+              "id": "C05",
+              "agency": "NIST",
+              "archived": false,
+              "source_date": "2026-01-05",
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "7be3fbea8f8bf0b20b349c8ad742d0ac553f86e677ce9557e8de4103919f1508",
+              "accessed_at": "2026-12-03T05:40:51.203399+00:00"
+            }
+          }
+        ],
+        "supported": true,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 3.61
+      }
+    },
+    {
+      "question": "How can I avoid reusing passwords?",
+      "before_top3_evidence": [
+        {
+          "id": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de:005",
+          "heading": "Use a Password Manager",
+          "text": "For most people, generating and remembering long, random and unique passwords for every account is not possible. Rather than write them down, use a password manager! A password manager is an easy-to-use program that generates, stores and even fills in all your passwords. Password managers tell us when we have weak or re-used passwords and can generate strong passwords for us. They can also automatically fill logins into sites and apps as we move from one to another. When we use a password manager, we only need to remember one strong password\u2014the one for the password manager itself. (Tip: Create a memorable long \u201cpassphrase\u201d as described above.) There are many password managers to choose from. Some are free, like the built-in password managers in your web browser, and some cost money. Search a trusted source for \u201cpassword managers\u201d like Consumer Reports, which offers a selection of highly rated password managers. Read reviews to compare options and find a",
+          "tokens": 200,
+          "score": 0.7110738737320579,
+          "source": {
+            "title": "Use Strong Passwords",
+            "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+            "id": "C01",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+            "accessed_at": "2026-12-03T05:40:51.158140+00:00"
+          }
+        },
+        {
+          "id": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de:006",
+          "heading": "Use a Password Manager",
+          "text": "a trusted source for \u201cpassword managers\u201d like Consumer Reports, which offers a selection of highly rated password managers. Read reviews to compare options and find a reputable program for you. When we use a password manager, we are much more likely to use a long, random and unique password on every site. And that makes it much harder for someone to steal our valuable information! And don't forget to enable MFA , especially for your email, social media accounts and financial accounts.",
+          "tokens": 96,
+          "score": 0.686289808711953,
+          "source": {
+            "title": "Use Strong Passwords",
+            "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+            "id": "C01",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+            "accessed_at": "2026-12-03T05:40:51.158140+00:00"
+          }
+        },
+        {
+          "id": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de:000",
+          "heading": "An Easy Way to Protect Your Accounts",
+          "text": "Simple passwords, such as 12345, or common identifying information, like birthdays and pet names, are not safe for protecting important accounts holding personal information. Using an easy-to-guess password is like locking the door but leaving the key in the lock. Weak passwords can quickly be broken by computer hackers. But it\u2019s impossible to remember a unique strong password for every account! The good news is that creating and storing strong passwords with the help of a \"password manager\" is one of the easiest ways to protect ourselves from someone logging into our accounts and stealing sensitive information, data, money or even our identities.",
+          "tokens": 128,
+          "score": 0.6461415543405078,
+          "source": {
+            "title": "Use Strong Passwords",
+            "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+            "id": "C01",
+            "agency": "CISA",
+            "archived": true,
+            "source_date": null,
+            "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+            "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+            "accessed_at": "2026-12-03T05:40:51.158140+00:00"
+          }
+        }
+      ],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "unavailable",
+        "fallback_reason": "disabled",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "How can I avoid reusing passwords?",
+        "answer": "Relevant source excerpts (check the passages for the scope of your question):\n\n[1] For most people, generating and remembering long, random and unique passwords for every account is not possible. Rather than write them down, use a password manager! A password manager is an easy-to-use program that generates, stores and even fills in all your passwords. Password managers tell us when we have weak or re-used passwords and can generate strong passwords for us. They can also automatically fill logins into sites and apps as we move from one to another. When we use a password manager, we only need to remember one strong password\u2014the one for the password manager itself. (Tip: Create a memorable long \u201cpassphrase\u201d as described above.) There are many password managers to choose from. Some are free, like the built-in password managers in your web browser, and some cost money. Search a trusted source for \u201cpassword managers\u201d like Consumer Reports, which offers a selection of highly rated password managers. Read reviews to compare options and find a\n\n[2] a trusted source for \u201cpassword managers\u201d like Consumer Reports, which offers a selection of highly rated password managers. Read reviews to compare options and find a reputable program for you. When we use a password manager, we are much more likely to use a long, random and unique password on every site. And that makes it much harder for someone to steal our valuable information! And don't forget to enable MFA , especially for your email, social media accounts and financial accounts.\n\n[3] Simple passwords, such as 12345, or common identifying information, like birthdays and pet names, are not safe for protecting important accounts holding personal information. Using an easy-to-guess password is like locking the door but leaving the key in the lock. Weak passwords can quickly be broken by computer hackers. But it\u2019s impossible to remember a unique strong password for every account! The good news is that creating and storing strong passwords with the help of a \"password manager\" is one of the easiest ways to protect ourselves from someone logging into our accounts and stealing sensitive information, data, money or even our identities.\n\n[4] Use a different strong password for each account. For example: Bank: k8dfh8c@Pfv0gB2 Email account: legal tiny facility freehand probable enamel Social media account: e246gs%mFs#3tv6",
+        "evidence": [
+          {
+            "id": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de:005",
+            "heading": "Use a Password Manager",
+            "text": "For most people, generating and remembering long, random and unique passwords for every account is not possible. Rather than write them down, use a password manager! A password manager is an easy-to-use program that generates, stores and even fills in all your passwords. Password managers tell us when we have weak or re-used passwords and can generate strong passwords for us. They can also automatically fill logins into sites and apps as we move from one to another. When we use a password manager, we only need to remember one strong password\u2014the one for the password manager itself. (Tip: Create a memorable long \u201cpassphrase\u201d as described above.) There are many password managers to choose from. Some are free, like the built-in password managers in your web browser, and some cost money. Search a trusted source for \u201cpassword managers\u201d like Consumer Reports, which offers a selection of highly rated password managers. Read reviews to compare options and find a",
+            "tokens": 200,
+            "score": 0.7110738737320579,
+            "source": {
+              "title": "Use Strong Passwords",
+              "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+              "id": "C01",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+              "accessed_at": "2026-12-03T05:40:51.158140+00:00"
+            }
+          },
+          {
+            "id": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de:006",
+            "heading": "Use a Password Manager",
+            "text": "a trusted source for \u201cpassword managers\u201d like Consumer Reports, which offers a selection of highly rated password managers. Read reviews to compare options and find a reputable program for you. When we use a password manager, we are much more likely to use a long, random and unique password on every site. And that makes it much harder for someone to steal our valuable information! And don't forget to enable MFA , especially for your email, social media accounts and financial accounts.",
+            "tokens": 96,
+            "score": 0.686289808711953,
+            "source": {
+              "title": "Use Strong Passwords",
+              "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+              "id": "C01",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+              "accessed_at": "2026-12-03T05:40:51.158140+00:00"
+            }
+          },
+          {
+            "id": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de:000",
+            "heading": "An Easy Way to Protect Your Accounts",
+            "text": "Simple passwords, such as 12345, or common identifying information, like birthdays and pet names, are not safe for protecting important accounts holding personal information. Using an easy-to-guess password is like locking the door but leaving the key in the lock. Weak passwords can quickly be broken by computer hackers. But it\u2019s impossible to remember a unique strong password for every account! The good news is that creating and storing strong passwords with the help of a \"password manager\" is one of the easiest ways to protect ourselves from someone logging into our accounts and stealing sensitive information, data, money or even our identities.",
+            "tokens": 128,
+            "score": 0.6461415543405078,
+            "source": {
+              "title": "Use Strong Passwords",
+              "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+              "id": "C01",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+              "accessed_at": "2026-12-03T05:40:51.158140+00:00"
+            }
+          },
+          {
+            "id": "C01:425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de:004",
+            "heading": "3. Make them unique",
+            "text": "Use a different strong password for each account. For example: Bank: k8dfh8c@Pfv0gB2 Email account: legal tiny facility freehand probable enamel Social media account: e246gs%mFs#3tv6",
+            "tokens": 52,
+            "score": 0.6269006902145394,
+            "source": {
+              "title": "Use Strong Passwords",
+              "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+              "id": "C01",
+              "agency": "CISA",
+              "archived": true,
+              "source_date": null,
+              "permission": "Agency-authored educational text; 17 USC 105; NIST reuse policy for C05. Images, stories and third-party material excluded.",
+              "content_hash": "425952ffeb9f86ebd40bcb901bd436e4000a741e62246ea7fc1a9936d81cb3de",
+              "accessed_at": "2026-12-03T05:40:51.158140+00:00"
+            }
+          }
+        ],
+        "supported": true,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 3.31
+      }
+    },
+    {
+      "question": "How do I bake a chocolate cake?",
+      "before_top3_evidence": [],
+      "after": {
+        "mode": "extractive",
+        "model": null,
+        "provider": null,
+        "generation_status": "not_attempted",
+        "fallback_reason": null,
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "question": "How do I bake a chocolate cake?",
+        "answer": "I could not find sufficiently relevant evidence in the imported sources. I cannot answer this from this corpus.",
+        "evidence": [],
+        "supported": false,
+        "limitation": "Extractive evidence mode: quoted source text, not an LLM-generated answer. Four CISA sources are archived; this is a teaching corpus, not current security advice.",
+        "latency_ms": 4.18
+      }
+    }
+  ]
+}

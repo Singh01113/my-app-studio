@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-12-03T05:42:12.338296+00:00",
+  "keyboard_and_contact": "Local and hosted: Tab focuses skip, Enter reaches #main; all four navigation links reach matching hashes; contact links to Singh01113. No hosted queries or account writes in this runner.",
+  "layouts": [
+    {
+      "target": "local",
+      "path": "/portfolio",
+      "width": 1440,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "local",
+      "path": "/portfolio",
+      "width": 390,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "local",
+      "path": "/portfolio",
+      "width": 320,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "local",
+      "path": "/assistant",
+      "width": 1440,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "local",
+      "path": "/assistant",
+      "width": 390,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "local",
+      "path": "/assistant",
+      "width": 320,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "hosted",
+      "path": "/portfolio",
+      "width": 1440,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "hosted",
+      "path": "/portfolio",
+      "width": 390,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "hosted",
+      "path": "/portfolio",
+      "width": 320,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "hosted",
+      "path": "/assistant",
+      "width": 1440,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "hosted",
+      "path": "/assistant",
+      "width": 390,
+      "horizontal_overflow": false
+    },
+    {
+      "target": "hosted",
+      "path": "/assistant",
+      "width": 320,
+      "horizontal_overflow": false
+    }
+  ]
+}

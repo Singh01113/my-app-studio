@@ -102,7 +102,7 @@ Do not assume a ChatGPT subscription gives this application API access.
 Limits: max 20 API attempts per UTC day persisted in the knowledge database,
 including failed requests; existing 5/min/client and 100/day public-query limits;
 no retries; one operation at a time; 1,200 output tokens including any reasoning;
-12,000 UTF-8 bytes of serialized question/passages; at most three retrieved chunks;
+12,000 UTF-8 bytes of serialized question/passages; at most four retrieved chunks;
 5-second connect and 20-second network inactivity timeouts; 64 KiB response cap.
 The 20-second timeout is a network inactivity timeout, not a hard whole-request
 wall-clock deadline. Browser requests time out after 30 seconds. A timed-out request

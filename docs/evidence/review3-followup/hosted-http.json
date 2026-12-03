@@ -1,0 +1,144 @@
+{
+  "checked_at": "2026-12-03T05:41:23.168592+00:00",
+  "scope": "Public TLS-verified GET only; redirects followed; no production import, login, deployment or restart. Private group links separately inspected in authorized signed-in browser.",
+  "results": [
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/",
+      "curl_exit": 0,
+      "result": "200 https://amman-app.134-209-120-185.sslip.io/",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/health",
+      "curl_exit": 0,
+      "result": "200 https://amman-app.134-209-120-185.sslip.io/health",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio",
+      "curl_exit": 0,
+      "result": "200 https://amman-app.134-209-120-185.sslip.io/portfolio",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/assistant",
+      "curl_exit": 0,
+      "result": "200 https://amman-app.134-209-120-185.sslip.io/assistant",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/api/knowledge/sources",
+      "curl_exit": 0,
+      "result": "200 https://amman-app.134-209-120-185.sslip.io/api/knowledge/sources",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/api/me",
+      "curl_exit": 0,
+      "result": "401 https://amman-app.134-209-120-185.sslip.io/api/me",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/api/admin",
+      "curl_exit": 0,
+      "result": "401 https://amman-app.134-209-120-185.sslip.io/api/admin",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/dashboard",
+      "curl_exit": 0,
+      "result": "200 https://amman-app.134-209-120-185.sslip.io/login",
+      "error": ""
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/admin",
+      "curl_exit": 0,
+      "result": "200 https://amman-app.134-209-120-185.sslip.io/login",
+      "error": ""
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world/use-strong-passwords",
+      "curl_exit": 0,
+      "result": "200 https://www.cisa.gov/secure-our-world/use-strong-passwords",
+      "error": ""
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world/turn-mfa",
+      "curl_exit": 0,
+      "result": "200 https://www.cisa.gov/secure-our-world/turn-mfa",
+      "error": ""
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+      "curl_exit": 0,
+      "result": "200 https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+      "error": ""
+    },
+    {
+      "url": "https://www.cisa.gov/secure-our-world/update-software",
+      "curl_exit": 0,
+      "result": "200 https://www.cisa.gov/secure-our-world/update-software",
+      "error": ""
+    },
+    {
+      "url": "https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+      "curl_exit": 0,
+      "result": "200 https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/multi-factor-authentication",
+      "error": ""
+    },
+    {
+      "url": "https://github.com/Singh01113",
+      "curl_exit": 0,
+      "result": "200 https://github.com/Singh01113",
+      "error": ""
+    },
+    {
+      "url": "https://github.com/Singh01113/my-app-studio",
+      "curl_exit": 0,
+      "result": "200 https://github.com/Singh01113/my-app-studio",
+      "error": ""
+    },
+    {
+      "url": "https://github.com/Singh01113/my-app-studio/blob/main/docs/projects/individual.md#rag-build",
+      "curl_exit": 0,
+      "result": "200 https://github.com/Singh01113/my-app-studio/blob/main/docs/projects/individual.md#rag-build",
+      "error": ""
+    },
+    {
+      "url": "https://amman-calc.134-209-120-185.sslip.io",
+      "curl_exit": 0,
+      "result": "200 https://amman-calc.134-209-120-185.sslip.io/",
+      "error": ""
+    },
+    {
+      "url": "https://github.com/Singh01113/my-server-studio",
+      "curl_exit": 0,
+      "result": "200 https://github.com/Singh01113/my-server-studio",
+      "error": ""
+    },
+    {
+      "url": "https://physics.192.81.212.73.sslip.io/",
+      "curl_exit": 0,
+      "result": "200 https://physics.192.81.212.73.sslip.io/",
+      "error": ""
+    },
+    {
+      "url": "https://github.com/Singh01113/my-app-studio/blob/main/docs/projects/individual.md#employer-postings",
+      "curl_exit": 0,
+      "result": "200 https://github.com/Singh01113/my-app-studio/blob/main/docs/projects/individual.md#employer-postings",
+      "error": ""
+    },
+    {
+      "url": "https://physics.192.81.212.73.sslip.io/health",
+      "curl_exit": 0,
+      "result": "200 https://physics.192.81.212.73.sslip.io/health",
+      "error": ""
+    },
+    {
+      "url": "https://physics.192.81.212.73.sslip.io/api/briefs/8",
+      "curl_exit": 0,
+      "result": "200 https://physics.192.81.212.73.sslip.io/api/briefs/8",
+      "error": ""
+    }
+  ]
+}

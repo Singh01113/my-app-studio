@@ -64,7 +64,7 @@ class KnowledgeService:
                 " I cannot answer this from this corpus."
             )
         else:
-            rows = self.store.retrieve(self.embedder.encode(question))
+            rows = self.store.retrieve(self.embedder.encode(question), top_k=4)
             evidence = [
                 {key: value for key, value in row.items() if key != "metadata"}
                 for row in rows
