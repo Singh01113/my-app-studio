@@ -201,3 +201,5 @@ Local full check: 153 passing tests; isolated import/restart and local/hosted br
 checks passed. Hosted still serves old code. No production restart/deploy/import,
 paid call, key creation or new learner excerpt. LEARNING is unchanged.
 [Detailed current results and limitations](docs/projects/individual.md#review-3-targeted-improvements).
+
+[Follow-up PR #11](https://github.com/Singh01113/my-app-studio/pull/11), implementation commit `10184cb`; remains unmerged pending release decisions.

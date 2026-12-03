@@ -55,7 +55,7 @@ individual work. Confirm the wording against Canvas before submitting.
 
 Owner requested safe fixes after submitting Canvas. Work starts from merged main
 `b5caab9e31ea9538e9463e7d21362121184b870e`, branch
-`codex/review-3-targeted-fixes`. All checks here are AI-executed, not peer feedback.
+`codex/review-3-targeted-fixes`. [Follow-up PR #11](https://github.com/Singh01113/my-app-studio/pull/11), implementation/evidence commit `10184cbe3ca2d4525c6b7f8dd5792a75e7364c9d`. [Exact current PR checks](https://github.com/Singh01113/my-app-studio/pull/11/checks). All checks here are AI-executed, not peer feedback.
 The earlier Review 1/2/3 evidence files are preserved unchanged.
 
 | Area | Implemented / tested locally now | Verified hosted now / remaining |
