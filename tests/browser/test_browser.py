@@ -215,11 +215,12 @@ def test_portfolio_navigation_and_assistant_empty_state(page, server):
 
 
 def test_final_products_public_articles(page, server):
-    """Anonymous readers can navigate both full articles at desktop/phone widths."""
+    """Anonymous readers can navigate all full articles at desktop/phone widths."""
     page.goto(server.url + "/portfolio")
     page.get_by_role("link", name="Final Products", exact=True).click()
     expect(page.get_by_role("heading", level=1)).to_have_text("Final Products")
     for name, title in (
+        ("Read physics article", "Physics Content System"),
         ("Read portfolio article", "Portfolio + Career Research"),
         ("Read technical article", "Cybersecurity RAG App + Technical Research"),
     ):

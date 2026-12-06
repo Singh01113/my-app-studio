@@ -43,8 +43,9 @@ def final_products(request: Request):
 
 @router.get("/portfolio/final-products/{article}", include_in_schema=False)
 def final_article(article: str, request: Request):
-    """Render only the two reviewed public articles."""
+    """Render only the reviewed public articles."""
     if article not in {
+        "physics-content-system",
         "portfolio-career-research",
         "cybersecurity-rag-technical-research",
     }:

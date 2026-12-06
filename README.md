@@ -1,5 +1,7 @@
 # IS373 App Studio
 
+[**Physics Content System — Final Product article**](https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/physics-content-system) · [Publication evidence](docs/evidence/physics-final-product/publication-notes.txt) · [Three-minute classroom demo](docs/evidence/physics-final-product/classroom-demo.txt)
+
 [**Final Products — public submission page**](https://amman-app.134-209-120-185.sslip.io/portfolio/final-products) · [Publication evidence](docs/evidence/final-products/README.md)
 
 [**Individual Portfolio + RAG — Research, Build and Review 3 checked-release evidence**](docs/projects/individual.md)

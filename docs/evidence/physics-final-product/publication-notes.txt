@@ -1,0 +1,34 @@
+Physics Content System portfolio publication — December 6, 2026
+
+User requested the dedicated article, current project card, existing-workflow
+deployment, public verification and a short classroom script. AI synthesized
+existing contribution and peer records; no new learner quote or observation was
+invented. Group main inspected at dcde4e19bc1a447f54529f6c20bedf41e5938019
+(PR19 merge). Group repository and production database were not modified.
+
+Full local studio.py check passed: Black/Pylint, 132 regression tests, 18
+cumulative contracts, and 4 actual Chromium journeys. The existing article
+journey now also covers the Physics article at 1440/390/320px, its title, full
+content, index return and unknown-article 404. A dependency deprecation warning
+remains. These are automated results, not a peer review or accessibility audit.
+The interactive CUA browser could not attach because of a desktop network-policy
+error. No manual visual inspection is claimed from that unavailable interface.
+
+Deployment uses the existing app-only Compose workflow. Five page files overlay
+the deployed source after previous hashes are checked. No unrelated local app
+code, settings, models or data are included. Previous source/image are retained
+for rollback. See deployment.json and public-verification.json for actual results.
+The group test counts in the article are historical evidence, not new reruns.
+The classroom script is prepared; classroom delivery and Canvas submission are
+not claimed. Instructor access to the private group repository remains a limit.
+
+Publication completed at 2026-12-06 14:56 UTC. Anonymous HTTPS returned 200
+for the exact article URL and all 14 checked portfolio/group URLs. Project-card,
+index and companion-article links resolve to the dedicated article. Unknown
+article remains 404. Group guide/source responses match the prepublication reads.
+All five unrelated service identities/images/start times/ports were preserved.
+The existing portfolio assistant remains generation-disabled, 5 documents and
+26 chunks. Full results are in the adjacent JSON records.
+
+Canvas URL:
+https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/physics-content-system

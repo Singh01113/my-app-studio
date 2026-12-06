@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-06T14:56:25.635876+00:00",
+  "previous_image": "sha256:948bfa6c885bc1b6b27d1357b3a3163bbed78dee3a1a29d98c143d30b703d365",
+  "rollback_tag": "amman-review2:before-physics-article-20261206",
+  "image": "sha256:921b9b8708e64efd7015d5176f65aae88563de9f89912325dad593f5a41b2a7a",
+  "existing_services_preserved": true,
+  "other_service_count": 5,
+  "files": {
+    "app/features/portfolio.py": "6c271884a2c9caa8bb63671c5a55495b269482df1fff4dd7f5dac6df4fcab728",
+    "app/templates/portfolio.html": "77c1ab1d08ac037c4e4cf70d18166dfd11da0f3377b4adceaba11d796866a37e",
+    "app/templates/final_products.html": "88ffcd1058a2ccd0abc3ede5c6285e756530af30b0426f08a3659cf88ebf90fd",
+    "app/templates/portfolio-career-research.html": "7e5fbdde4beb80d53d07769960dd42c363d93d171045d6d10419a521a4a5312b",
+    "app/templates/physics-content-system.html": "c714680c94e7710e63585b5cf6ff0eecd46e493fd9cd7b18e6969b183df79f8b"
+  },
+  "scope": "Five portfolio page files only; no database, model, generation configuration, proxy or group application change."
+}

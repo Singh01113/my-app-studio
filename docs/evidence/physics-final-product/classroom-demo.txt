@@ -1,0 +1,60 @@
+IS373 Final Product — Physics Content System
+Amman Singh | Short classroom demonstration (about 3 minutes)
+
+Before presenting
+Open these three public tabs. Stay logged out; this demonstration reads existing
+records and does not import, edit, approve or publish anything.
+1. Portfolio article:
+   https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/physics-content-system
+2. Published guide:
+   https://physics.192.81.212.73.sslip.io/guides/8
+3. NASA source:
+   https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/motion-of-free-falling-object/
+
+0:00–0:25 — Open the portfolio article
+“Our reader is an introductory physics student who needs an explanation they can
+verify. Our working system connects study guides to source evidence and requires
+independent editorial review before publication. My focus was the PostgreSQL
+database, integrity and retrieval evaluation, with Codex assistance.”
+
+0:25–1:10 — Open guide #8 and its NASA citation
+“This is published guide eight, version four. Kushal authored it with Codex
+assistance, and Shiv independently reviewed and published it. The model is a drop
+from rest, constant gravity and negligible air resistance, with downward positive.
+At two seconds, V = gt gives 19.6 metres per second downward, and X = one-half gt
+squared gives 19.6 metres downward. Here is the original NASA table to verify it.”
+
+1:10–1:45 — Follow the stored-source link in the article
+“NASA-FREEFALL-01, revision one, is connected to evidence NASA-FREEFALL-01-E01.
+PostgreSQL stores its provenance, conditions, locator and concept relationships.
+My work addressed duplicate identities, atomic imports, revisions and immutable
+publication snapshots, so the stored evidence matches what was reviewed.
+Graph search connects concept aliases to evidence; it is not an LLM.”
+
+Optional live search: use the article's graph-search link for “free fall.”
+If the current result differs, describe what is actually visible. Do not claim
+every free-fall wording retrieves NASA, or switch modes without saying so.
+
+1:45–2:25 — Show the feedback section and PR #16 link
+“Raj reported difficulty reading without JavaScript and an irrelevant fallback.
+Kushal directed a server-rendered reader correction. Shiv's review also found an
+oversized-ID error, which was corrected before release. Raj then reported finding
+the guide and NASA source without assistance. Those reports came through Kushal;
+I did not collect or witness that attempt. The approximate 15-to-10-second times
+are not a controlled benchmark. Later preview and sign explanations were improved,
+but the reported source permission error remains unreproduced.”
+
+2:25–3:00 — Show retrieval results, evidence and team credits
+“On the original set, graph retrieved the expected evidence in six of six cases
+and keyword in two of six. On eight held-out cases, both managed only two.
+My experimental retrieval policy regressed, so it was preserved but not shipped.
+The isolated recovery tests cover 14 tables and four migrations; that does not
+prove production recovery. Kushal owns frontend, integration and deployment;
+Shiv contributed APIs, authentication, intake and editorial review; I contributed
+database integrity and retrieval work. The article links the code and actual logs.”
+
+Fallback
+If the live service fails, say “The live service is unavailable right now,” and
+show the article's dated evidence links. Do not describe a recorded test as a
+successful live demonstration. Private GitHub links may require instructor access.
+This script is prepared, not evidence that the classroom demonstration occurred.
