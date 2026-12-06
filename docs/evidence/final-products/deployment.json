@@ -1,0 +1,17 @@
+{
+  "time": "2026-12-06T14:46:56.580487+00:00",
+  "previous_image": "sha256:7de2a40f586338f2641600239bc8de17856984d4acc1c9598027392a9409b71d",
+  "image": "sha256:948bfa6c885bc1b6b27d1357b3a3163bbed78dee3a1a29d98c143d30b703d365",
+  "existing_services_preserved": true,
+  "other_service_count": 5,
+  "files": {
+    "app/features/portfolio.py": "18827bbd4649bcffd1b50ec2d86244d605899ee081fbc9d8abc31cf1ffe3198f",
+    "app/static/portfolio.css": "3cdb5127ae130cf16b7cc78cf0a20f3a164354e0b8def6cc85731fae10a58b79",
+    "app/templates/portfolio_base.html": "784096341d71d6e0d773bf564f6b6e9346904dea15f9b7d83729b40d181a03a6",
+    "app/templates/portfolio.html": "d5a8e29919b83ee910c0863dd74cfb66e0d8794a2cb2af2f34cd84f4af1c712a",
+    "app/templates/final_products.html": "32d1e81d1f2f0ed10e91dfa40c10038314922d86cd938de4dfa619a2d01f8525",
+    "app/templates/portfolio-career-research.html": "1d163362785becd3eaf47aff67757b512ea80be15d9f88a42bb42473835cb7af",
+    "app/templates/cybersecurity-rag-technical-research.html": "21e67144d2a1873719d7dc2615676330920a353923d9e018985cc5a685cb56a8"
+  },
+  "scope": "Seven page-related files over existing deployed source. Retrieval, generation configuration, persistent data, proxy and other services unchanged."
+}

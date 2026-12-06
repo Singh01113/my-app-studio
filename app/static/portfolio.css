@@ -598,3 +598,19 @@ blockquote {
     overflow:visible
   }
 }
+
+/* Long-form final project articles retain the portfolio's shared identity. */
+.article-page { max-width: 900px; padding-bottom: 64px; }
+.article-heading { padding: 64px 0 40px; }
+.article-heading .eyebrow { margin-top: 24px; font-size: 14px; }
+.article-heading h1 { font-size: clamp(36px, 5vw, 58px); }
+.article-page h2 { margin-top: 48px; font-size: 30px; }
+.article-page li { margin-bottom: 16px; }
+.article-page a, .article-page code { overflow-wrap: anywhere; }
+.final-products .project p { font-size: 16px; }
+.final-products .project h2 { font-size: 28px; }
+.final-products .project .button { margin-top: auto; }
+@media (max-width: 600px) {
+  .article-heading { padding-top: 36px; }
+  .article-page h2 { font-size: 26px; }
+}

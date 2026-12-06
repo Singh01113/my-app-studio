@@ -1,5 +1,7 @@
 # IS373 App Studio
 
+[**Final Products — public submission page**](https://amman-app.134-209-120-185.sslip.io/portfolio/final-products) · [Publication evidence](docs/evidence/final-products/README.md)
+
 [**Individual Portfolio + RAG — Research, Build and Review 3 checked-release evidence**](docs/projects/individual.md)
 
 Live: [portfolio](https://amman-app.134-209-120-185.sslip.io/portfolio) · [knowledge assistant](https://amman-app.134-209-120-185.sslip.io/assistant).

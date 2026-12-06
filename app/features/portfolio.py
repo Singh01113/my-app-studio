@@ -33,6 +33,27 @@ def portfolio(request: Request):
     )
 
 
+@router.get("/portfolio/final-products", include_in_schema=False)
+def final_products(request: Request):
+    """Public submission index, without an account requirement."""
+    return request.app.state.templates.TemplateResponse(
+        request=request, name="final_products.html", context={}
+    )
+
+
+@router.get("/portfolio/final-products/{article}", include_in_schema=False)
+def final_article(article: str, request: Request):
+    """Render only the two reviewed public articles."""
+    if article not in {
+        "portfolio-career-research",
+        "cybersecurity-rag-technical-research",
+    }:
+        raise HTTPException(404, "Article not found")
+    return request.app.state.templates.TemplateResponse(
+        request=request, name=article + ".html", context={}
+    )
+
+
 @router.get("/assistant", include_in_schema=False)
 def assistant(request: Request):
     """Render the working retrieval interface with an honest answer-mode label."""

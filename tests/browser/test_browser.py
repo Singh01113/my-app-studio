@@ -212,3 +212,27 @@ def test_portfolio_navigation_and_assistant_empty_state(page, server):
         "No documents have been imported"
     )
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
+
+def test_final_products_public_articles(page, server):
+    """Anonymous readers can navigate both full articles at desktop/phone widths."""
+    page.goto(server.url + "/portfolio")
+    page.get_by_role("link", name="Final Products", exact=True).click()
+    expect(page.get_by_role("heading", level=1)).to_have_text("Final Products")
+    for name, title in (
+        ("Read portfolio article", "Portfolio + Career Research"),
+        ("Read technical article", "Cybersecurity RAG App + Technical Research"),
+    ):
+        page.get_by_role("link", name=name, exact=True).click()
+        expect(page.get_by_role("heading", level=1)).to_have_text(title)
+        expect(
+            page.get_by_role("heading", name="Evidence and reproducibility")
+        ).to_be_visible()
+        assert page.locator("article").inner_text().count(" ") > 650
+        for width in (1440, 390, 320):
+            page.set_viewport_size({"width": width, "height": 900})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        page.get_by_role("link", name="Return to Final Products", exact=True).click()
+    assert (
+        page.request.get(server.url + "/portfolio/final-products/unknown").status == 404
+    )

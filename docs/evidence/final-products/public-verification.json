@@ -1,0 +1,74 @@
+{
+  "checked_at": "2026-12-06T14:47:13.283532+00:00",
+  "http": [
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio/final-products",
+      "status": 200
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/portfolio-career-research",
+      "status": 200
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/cybersecurity-rag-technical-research",
+      "status": 200
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio",
+      "status": 200
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/assistant",
+      "status": 200
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/health",
+      "status": 200
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/api/knowledge/sources",
+      "status": 200
+    }
+  ],
+  "browser": [
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/portfolio-career-research",
+      "width": 1440,
+      "heading": "Portfolio + Career Research",
+      "no_overflow": true
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/portfolio-career-research",
+      "width": 390,
+      "heading": "Portfolio + Career Research",
+      "no_overflow": true
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/portfolio-career-research",
+      "width": 320,
+      "heading": "Portfolio + Career Research",
+      "no_overflow": true
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/cybersecurity-rag-technical-research",
+      "width": 1440,
+      "heading": "Cybersecurity RAG App + Technical Research",
+      "no_overflow": true
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/cybersecurity-rag-technical-research",
+      "width": 390,
+      "heading": "Cybersecurity RAG App + Technical Research",
+      "no_overflow": true
+    },
+    {
+      "url": "https://amman-app.134-209-120-185.sslip.io/portfolio/final-products/cybersecurity-rag-technical-research",
+      "width": 320,
+      "heading": "Cybersecurity RAG App + Technical Research",
+      "no_overflow": true
+    }
+  ],
+  "generation_status": "disabled",
+  "documents": 5,
+  "chunks": 26
+}
